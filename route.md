@@ -16,4 +16,6 @@
 
 ## IP
 
-All correspend to sing-box rule [ip_cidr](https://sing-box.sagernet.org/configuration/route/rule/#ip_cidr).
+If value is `private`, [`ip_is_private`](https://sing-box.sagernet.org/configuration/route/rule/#ip_is_private) will be enabled.
+
+Besides, all correspend to sing-box rule [`ip_cidr`](https://sing-box.sagernet.org/configuration/route/rule/#ip_cidr).
