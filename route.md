@@ -16,6 +16,12 @@
 
 ## IP
 
+When enabling DNS leak mode or precise mode, if rule starts with `dns:`, this rule will **JUST** apply for DNS rule.
+
 If value is `private`, [`ip_is_private`](https://sing-box.sagernet.org/configuration/route/rule/#ip_is_private) will be enabled.
 
 Besides, all correspend to sing-box rule [`ip_cidr`](https://sing-box.sagernet.org/configuration/route/rule/#ip_cidr).
+
+## Rule Set
+
+When enabling DNS leak mode or precise mode, if rule starts with `dns:`, this rule will **JUST** apply for DNS rule. Or just the rule starts with `geosite-` will apply the DNS settings.
