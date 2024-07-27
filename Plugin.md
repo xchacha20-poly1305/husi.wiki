@@ -1,0 +1,31 @@
+Plugins for husi is used to provide binaries, which cannot be included in the main application due to their size.
+
+Usage: Install the plugin for the protocol you need.
+
+# Providers
+
+Internal supported providers:
+
+* [husi](https://github.com/xchacha20-poly1305/husi)
+* [Exclave](https://github.com/dyhkwong/Exclave)
+* [SagerNet](https://github.com/SagerNet/SagerNet)
+* [MatsuriDayo](https://github.com/MatsuriDayo/plugins)
+
+Besides, you can set custom plugin provider's prefix in setting. Because plugins are using external binaries, please make sure you **TOTALLY trust** the provider.
+
+# FAQ
+
+## Plugin installed, but it shows "Plugin not found"
+
+Some rogue software provides a poor user experience and countless malicious features, including background auto-start, mutual wake-up, and **push advertisements**. As a result, some manufacturers, while restricting these applications, also limit normal functions.
+
+The standard Android OS does not have permissions named "Autostart" or similar, as this is just a normal cross-application call through one of the four major components of Android, and the plugin does not run continuously in the background.
+
+These ways may solve your problem:
+
+1. Give the plugin "Autostart" promission. Raise the priority of "Power saving" for plugin.
+2. Give husi the promission of reading the App list.
+
+## Failed with "... exits too fast"
+
+This is a generic message without any information, basically due to problems in your profile.
