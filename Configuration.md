@@ -9,3 +9,11 @@ What you see is what you get, with some exceptions:
 * The Chinese apps scanner will only scan system apps if "Show system apps" is checked.
 
 * If the VPN does not remain running after swiping away the recent tasks card, please try granting the app "auto-start" permission.
+
+# Certificate Authority
+
+* Enable "Use Mozilla CA Certificate Program" to just trust the certificates trusted by Mozilla.
+
+* If `/sdcard/Android/data/fr.husi/files/ca.pem` exist, husi will try to read cerificate from it and load it into trusted roots.
+
+* Just in effect for husi, not for plugins.
