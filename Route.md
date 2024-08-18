@@ -22,6 +22,12 @@ If value is `private`, [`ip_is_private`](https://sing-box.sagernet.org/configura
 
 Besides, all correspend to sing-box rule [`ip_cidr`](https://sing-box.sagernet.org/configuration/route/rule/#ip_cidr).
 
+## Source IP
+
+When value is `private`, enable [`source_ip_is_private`](https://sing-box.sagernet.org/configuration/route/rule/#source_ip_is_private)
+
+Other case plus rule to [`source_ip_cidr`](https://sing-box.sagernet.org/configuration/route/rule/#source_ip_is_private)
+
 ## Rule Set
 
 When enabling DNS leak mode or precise mode, if rule starts with `dns:`, this rule will **JUST** apply for DNS rule. Or just the rule starts with `geosite-` will apply the DNS settings.
