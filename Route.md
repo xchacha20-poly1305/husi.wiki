@@ -2,9 +2,22 @@
 
 * One line corresponds to one rule.
 
-* Uses V2Ray style grammar.
+* Uses V2Ray style grammar. But what different from it is that here use `+` to append tags.
+
+    Now supported flags:
+
+    1.  `tag`:  Support Domain and _IP_ settings. If it be enabled, this rule will **JUST**  sets for DNS.
+
+Example：
+
+```
+set+dns:geosite:microsoft
+domain:cloudflare.com
+```
 
 ## Domain
+
+* When starts with `set:`, correspond to sing-box rule [rule-set](https://sing-box.sagernet.org/configuration/route/rule/#rule_set).
 
 * When starts with `full:`, correspond to sing-box rule [domain](https://sing-box.sagernet.org/configuration/route/rule/#domain).
 
@@ -16,8 +29,6 @@
 
 ## IP
 
-When enabling DNS leak mode or precise mode, if rule starts with `dns:`, this rule will **JUST** apply for DNS rule.
-
 If value is `private`, [`ip_is_private`](https://sing-box.sagernet.org/configuration/route/rule/#ip_is_private) will be enabled.
 
 Besides, all correspend to sing-box rule [`ip_cidr`](https://sing-box.sagernet.org/configuration/route/rule/#ip_cidr).
@@ -27,7 +38,3 @@ Besides, all correspend to sing-box rule [`ip_cidr`](https://sing-box.sagernet.o
 When value is `private`, enable [`source_ip_is_private`](https://sing-box.sagernet.org/configuration/route/rule/#source_ip_is_private)
 
 Other case plus rule to [`source_ip_cidr`](https://sing-box.sagernet.org/configuration/route/rule/#source_ip_is_private)
-
-## Rule Set
-
-When enabling DNS leak mode or precise mode, if rule starts with `dns:`, this rule will **JUST** apply for DNS rule. Or just the rule starts with `geosite-` will apply the DNS settings.

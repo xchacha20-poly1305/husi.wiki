@@ -1,0 +1,37 @@
+# v0.9.0
+
+## Rules
+
+1. Remove single `rule-set` settings. Now if you want to use rule-set, please use `domain` and `ip` settings instead.
+
+Old：
+
+```
+// rule-set
+geosite-cn
+geoip-cn
+```
+
+New：
+
+```
+// domain
+set:geosite-cn
+```
+
+```
+// IP
+set:geoip:cn
+```
+
+2. Remove automatic DNS modes. If you prefer to special DNS settings, please see [Route](./Route.md).
+
+## Protocol
+
+Remove support of [Trojan-go](https://github.com/p4gefau1t/trojan-go). **Since then your Trojan-go configuration will be removed.**
+
+Some alternatives of its features:
+
+* smux: sing-box has already adapted it.
+
+* shadowsocks crypto: Few existing use cases.
