@@ -2,6 +2,10 @@ Plugins for husi is used to provide binaries, which cannot be included in the ma
 
 Usage: Install the plugin for the protocol you need.
 
+# Special situation
+
+Not update Naiveproxy plugin any more, please use the build of [upstream](https://github.com/klzgrad/naiveproxy/releases).
+
 # Providers
 
 Internal supported providers:
