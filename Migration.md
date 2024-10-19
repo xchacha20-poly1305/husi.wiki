@@ -35,3 +35,7 @@ Some alternatives of its features:
 * smux: sing-box has already adapted it.
 
 * shadowsocks crypto: Few existing use cases.
+
+## Plugin
+
+Not update Naiveproxy plugin any more, please use the build of [upstream](https://github.com/klzgrad/naiveproxy/releases).
