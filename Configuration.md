@@ -8,7 +8,7 @@ What you see is what you get, with some exceptions:
 
 * The Chinese apps scanner will only scan system apps if "Show system apps" is checked.
 
-* If the VPN does not remain running after swiping away the recent tasks card, please try granting the app "auto-start" permission.
+* If the VPN does not remain running after swiping away the recent tasks card, please try enable "Acquire Wakelock" and granting the app "auto-start" permission.
 
 # Certificate Authority
 
