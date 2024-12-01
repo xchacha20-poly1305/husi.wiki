@@ -1,3 +1,10 @@
+# v0.10
+
+
+## Settings
+
+1. Remove sniff override option temporally.
+
 # v0.9.0
 
 ## Rules
