@@ -1,5 +1,11 @@
 # v0.10
 
+## Protocol
+
+### Hysteria2
+
+1. Supports both sing-box and Hysteria2's port hopping syntax. (`443`, `444-445`, `446:450` are all supported)
+2. Changed the port hopping interval format: Uses Go-style Duration syntax.
 
 ## Settings
 
