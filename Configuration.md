@@ -14,6 +14,14 @@ What you see is what you get, with some exceptions:
 
 * Enable "Use Mozilla CA Certificate Program" to just trust the certificates trusted by Mozilla.
 
-* If `/sdcard/Android/data/fr.husi/files/ca.pem` exist, husi will try to read cerificate from it and load it into trusted roots.
+* If `/sdcard/Android/data/fr.husi/files/ca.pem` exist, husi will try to read certificate from it and load it into trusted roots.
 
 * Just in effect for husi, not for plugins.
+
+# Network Interface
+
+Learn <https://sing-box.sagernet.org/configuration/shared/dial/#network_strategy>
+
+Network Preferred Interface always set for [network_type](https://sing-box.sagernet.org/configuration/shared/dial/#network_type).
+
+It is worth noting that this settings may not work on some devices.(Error: `operation not permitted` )
