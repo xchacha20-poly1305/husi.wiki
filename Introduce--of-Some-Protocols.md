@@ -1,6 +1,8 @@
-## Hysteria2
+## Hysteria 1/2
 
-Not support internal port hopping since v0.7. Please use Hysteria2 plugin instead.
+Hysteria1 has stopped supporting internal port hopping since v0.7. Please use plugin instead.
+
+Support origin or sing-box style port hopping syntax. When sharing, it will use origin style.
 
 ## Juicity
 
