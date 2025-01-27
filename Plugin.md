@@ -17,6 +17,8 @@ Internal supported providers:
 
 Besides, you can set custom plugin provider's prefix in setting. Because plugins are using external binaries, please make sure you **TOTALLY trust** the provider.
 
+Due to the universal nature of the plugin, you don't have to install the same plugin from different providers.
+
 # FAQ
 
 ## Plugin installed, but it shows "Plugin not found"
