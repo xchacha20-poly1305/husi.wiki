@@ -18,7 +18,7 @@ What you see is what you get, with some exceptions:
 
 # Certificate Authority
 
-* Enable "Use Mozilla CA Certificate Program" to just trust the certificates trusted by Mozilla.
+* You can choose one of them: system trusted, Mozilla trusted and both system trusted and user added.
 
 * If `/sdcard/Android/data/fr.husi/files/ca.pem` exist, husi will try to read certificate from it and load it into trusted roots.
 
