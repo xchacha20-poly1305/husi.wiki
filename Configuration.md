@@ -12,6 +12,10 @@ What you see is what you get, with some exceptions:
 
 * Ping Status: If unavailable, click to view detailed error reasons.  As long as a value is displayed, you can long-press to perform a URL Test.
 
+* Append HTTP Proxy: Simultaneously with VPN creation, [set a recommended HTTP proxy](https://developer.android.com/reference/kotlin/android/net/VpnService.Builder#setHttpProxy(android.net.ProxyInfo)).  Using an HTTP proxy is generally more efficient than handling through Tun.
+
+    You can also set an [HTTP proxy bypass list](https://developer.android.com/reference/kotlin/android/net/ProxyInfo#buildDirectProxy(kotlin.String,%20kotlin.Int,%20kotlin.collections.MutableList)). This might resolve issues with some Chinese apps (e.g., Zhihu, JD.com, iFlytek) becoming unusable after setting an HTTP proxy.  If left empty, a built-in list will be used. If you don't want to set any values, you can just set a single "#".
+
 # Certificate Authority
 
 * Enable "Use Mozilla CA Certificate Program" to just trust the certificates trusted by Mozilla.
