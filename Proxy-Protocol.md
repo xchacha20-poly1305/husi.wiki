@@ -1,3 +1,8 @@
+## General
+
+* "Custom outbound settings" will be merged into the corresponding outbound.  However, the labels will be automatically generated.
+* "Custom settings" will be merged with the final configuration.
+
 ## VMess
 
 * [Global padding](https://sing-box.sagernet.org/configuration/outbound/vmess/#global_padding): This option is [force-enabled in V2Ray for all encryption methods except `aes-128-ctr`](https://github.com/v2fly/v2ray-core/blob/45e741bae00e2fda57dc8fb911c0ee16fe2e030b/proxy/vmess/outbound/outbound.go#L207).  For compatibility, Husi also forces this option on.  
