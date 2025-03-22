@@ -1,5 +1,3 @@
-Also called proxy groups.
-
 # UI Usage
 
 1. Create the group manually using the Add button on the Toolbar (top right corner).
