@@ -19,6 +19,8 @@ Besides, you can set custom plugin provider's prefix in setting. Because plugins
 
 Due to the universal nature of the plugin, you don't have to install the same plugin from different providers.
 
+When initiating a plugin, husi will try to use the one published by husi first. If not, it will pick a random one.
+
 # FAQ
 
 ## Plugin installed, but it shows "Plugin not found"
