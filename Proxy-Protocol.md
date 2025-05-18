@@ -12,9 +12,13 @@
 
 ## Hysteria 1/2
 
-Hysteria1 has stopped supporting internal port hopping since v0.7. Please use plugin instead.
-
 Support origin or sing-box style port hopping syntax. When sharing, it will use origin style.
+
+Ports entry example:
+
+```
+443,444-445,446:447,999
+```
 
 ## Juicity
 
@@ -22,4 +26,4 @@ No "Advanced plugin" supports anymore. Please use common Juicity plugin.
 
 ## AnyTLS
 
-The original server implementation [only to use self-signed certificate](https://github.com/anytls/anytls-go/blob/4636d90462fa21a510420512d7706a9acf69c7b9/cmd/server/main.go#L63-L68), so if you are using it, you have to enable "Allow insecure". Reference: [Developers explanation](https://github.com/anytls/anytls-go/blob/main/docs/faq.md#为什么是自签证书)
+The original server implementation [only to use self-signed certificate](https://github.com/anytls/anytls-go/blob/4636d90462fa21a510420512d7706a9acf69c7b9/cmd/server/main.go#L63-L68), so if you are using it, you have to enable "Allow insecure", or you can use tools-get cert to pin the cert ( It is noticeable that if you restart your server, the cert will be generated again. ). Reference: [AnyTLS documentation](https://github.com/anytls/anytls-go/blob/main/docs/faq.md#为什么是自签证书)
