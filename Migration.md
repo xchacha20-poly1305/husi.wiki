@@ -1,3 +1,9 @@
+# v0.11
+
+## Settings
+
+Removed the sniffing option in settings. You now need to add a high-priority sniff action in the route (preferably set as the first one). If you are using the default rules, please reset the rules to apply the latest changes.
+
 # v0.10
 
 ## Protocol
