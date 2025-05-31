@@ -1,12 +1,12 @@
 # v0.11
 
-## Settings
+## Settings / Route
 
 Remove the sniffing option in settings. You now need to add a high-priority `sniff `action in the route (preferably set as the first one). If you are using the default rules, please reset the rules to apply the latest changes.
 
 Remove "Force resolve". You can use route action `resolve` instead of it.
 
-Remove "DNS Routine". Now we build DNS rules for all domain rules. At the same time, we removed the internal DNS hijack rule, so you'd better add a `hijack-dns` action for DNS protocol or 53 port.
+Remove "DNS Routine". Now we build DNS rules based on `+dns` or `-dns`. At the same time, we removed the internal DNS hijack rule, so you'd better add a `hijack-dns` action for DNS protocol or 53 port. See [Route](./Route.md).
 
 # v0.10
 

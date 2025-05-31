@@ -2,11 +2,9 @@
 
 * One line corresponds to one rule.
 
-* Uses V2Ray style grammar. But what different from it is that here use `+` to append tags.
+* Uses V2Ray style grammar. But what different from it is that we can use `+dns` ( Defaultly applied by domain rules ) or `-dns` ( Defaultly applied by IP rules ) tag.
 
-    Now supported flags:
-
-    1.  `tag`:  Support Domain and _IP_ settings. If it be enabled, this rule will **JUST**  sets for DNS.
+    If use `+dns` tag, it will also build DNS rule; If use `-dns` tag, it will not build DNS rule.
 
 Example：
 
@@ -14,7 +12,7 @@ Example：
 set+dns:geosite-microsoft
 domain:cloudflare.com
 [2001:4860:4860::8888]
-full:api.github.com
+full-dns:api.github.com
 ```
 
 ## Domain
