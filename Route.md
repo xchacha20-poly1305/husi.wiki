@@ -11,8 +11,10 @@
 Example：
 
 ```
-set+dns:geosite:microsoft
+set+dns:geosite-microsoft
 domain:cloudflare.com
+[2001:4860:4860::8888]
+full:api.github.com
 ```
 
 ## Domain
