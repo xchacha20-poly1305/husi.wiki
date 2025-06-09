@@ -6,7 +6,7 @@ Remove the sniffing option in settings. You now need to add a high-priority `sni
 
 Remove "Force resolve". You can use route action `resolve` instead of it.
 
-Remove "DNS Routine". Now we build DNS rules based on `+dns` or `-dns`. At the same time, we removed the internal DNS hijack rule, so you'd better add a `hijack-dns` action for DNS protocol or 53 port. See [Route](./Route.md).
+Remove "DNS Routine". Now we build DNS rules based on `+dns` or `-dns`. At the same time, we removed the internal DNS hijack rule, so you'd better add a `hijack-dns` action for DNS protocol or 53 port. See [Route](./Route).
 
 # v0.10
 
@@ -43,7 +43,7 @@ set:geosite-cn
 set:geoip:cn
 ```
 
-2. Remove automatic DNS modes. If you prefer to special DNS settings, please see [Route](./Route.md).
+2. Remove automatic DNS modes. If you prefer to special DNS settings, please see [Route](./Route).
 
 ## Protocol
 

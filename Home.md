@@ -8,18 +8,18 @@ Welcome to the husi wiki!
 
 # Content | 目录
 
-[Migration](./Migration.md) | [迁移](./迁移.md)
+[Migration](./Migration) | [迁移](./迁移)
 
-[Configuration](./Configuration.md) | [配置](./配置.md)
+[Configuration](./Configuration) | [配置](./配置)
 
-[Group](./Group.md) | [分组](./分组.md)
+[Group](./Group) | [分组](./分组)
 
-[Route](./Route.md) | [路由](./路由.md)
+[Route](./Route) | [路由](./路由)
 
-[Proxy-Protocol](./Proxy-Protocol.md) | [代理协议](./代理协议.md)
+[Proxy-Protocol](./Proxy-Protocol) | [代理协议](./代理协议)
 
-[Plugin](./Plugin.md) | [插件](./插件.md)
+[Plugin](./Plugin) | [插件](./插件)
 
-[Release](./Release.md) | [发行版](./发行版.md)
+[Release](./Release) | [发行版](./发行版)
 
-[Culture](./Culture.md) | [虎兕正义](./虎兕正义.md)
+[Culture](./Culture) | [虎兕正义](./虎兕正义)
