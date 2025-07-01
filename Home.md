@@ -23,3 +23,5 @@ Welcome to the husi wiki!
 [Release](./Release) | [发行版](./发行版)
 
 [Culture](./Culture) | [虎兕正义](./虎兕正义)
+
+[FAQ](./FAQ) | [常见问题](./常见问题)

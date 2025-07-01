@@ -1,0 +1,47 @@
+# Why is feature X missing?
+
+Every program includes novel features and omits someone's favorite feature. Your favorite feature might be missing because it doesn't fit, because it affects design clarity, because it's a bad idea, or even because the developer lacks the ability or doesn't have the need for it.
+
+If Husi's lack of feature X bothers you, please forgive us and investigate the features that Husi does have. You might find they make up for the absence of X in interesting ways.
+
+## Why is there no support for parsing Clash / mihomo configurations?
+
+Previously, due to chaotic, missing, or insufficient sharing standards for proxy protocols, and laziness from some subscription providers' (so-called "airports") panels, configurations imported via share links often had missing information or escaping errors. The missing "Allow Insecure" parameter, in particular, made it impossible to connect to many configurations with self-signed certificates. At the same time, provider-specific Clash configurations recorded many parameters in detail, resulting in a better end-user experience. However, as sharing link standards have improved, protocol creators have become more willing to specify sharing standards, new provider panel forks have emerged, and providers have consciously improved the share link experience, importing from share links is no longer a difficult task.
+
+Furthermore, Husi uses importing sing-box configurations instead of Clash configurations because we use sing-box internally. Also, the configuration fields in sing-box have consistent meanings, which helps avoid other compatibility issues.
+
+## Why is XHTTP not supported?
+
+It's too complex, and I lack the ability to implement it.
+
+However, you can use other methods like Multiplex + padding or the AnyTLS protocol to achieve strong anti-censorship capabilities.
+
+## Why is there no service to generate Cloudflare WARP configurations?
+
+1. It relies on a non-free network service.
+2. It can only generate WireGuard configurations that are not resistant to blocking. There have been several instances in the past where WARP's availability has significantly decreased. WARP is not an effective means of dealing with the GFW.
+3. A large number of end-users equate WireGuard with WARP, which is frustrating. Cutting it off at the source is the best way to deal with this kind of meaningless feedback.
+
+## Multi-platform support like Android TV / iOS
+
+Limited by ability and devices, the developer doesn't have this need.
+
+# SimpleMenu Display Issues
+
+When you encounter display issues with SimpleMenu-related options, it is highly likely that you have modified some system settings, especially developer options. These settings generally do not need to be adjusted, and doing so can cause problems.
+
+Reference: [#242](https://github.com/xchacha20-poly1305/husi/issues/242) [#368](https://github.com/xchacha20-poly1305/husi/issues/368)
+
+# Nightly Build Lag
+
+Nightly builds have debugging enabled, which includes many development-related overheads that are irrelevant to daily use.
+
+Reference: [#354](https://github.com/xchacha20-poly1305/husi/issues/354)
+
+# The icon is ugly, the name is weird/pretentious/unpleasant
+
+See [Culture](./Culture#Icon).
+
+# Can't use it / Profile won't connect! / Other software works but Husi doesn't
+
+Husi is not suitable for you.
