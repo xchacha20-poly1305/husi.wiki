@@ -10,7 +10,7 @@ What you see is what you get, with some exceptions:
 
 * If the VPN does not remain running after swiping away the recent tasks card, please try enable "Acquire Wakelock" and granting the app "auto-start" permission.
 
-* Ping Status: If unavailable, click to view detailed error reasons.  As long as a value is displayed, you can long-press to perform a URL Test.
+* Ping Status: If unavailable, click to view detailed error reasons.
 
 * Append HTTP Proxy: Simultaneously with VPN creation, [set a recommended HTTP proxy](https://developer.android.com/reference/kotlin/android/net/VpnService.Builder#setHttpProxy(android.net.ProxyInfo)).  Using an HTTP proxy is generally more efficient than handling through Tun.
 
