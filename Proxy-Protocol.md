@@ -9,6 +9,9 @@
 
 * [Authenticated length](https://sing-box.sagernet.org/configuration/outbound/vmess/#authenticated_length): This option was added to V2Ray a long time ago to address some [VMess' flaws](https://github.com/v2fly/v2ray-core/pull/940), but it has never been enabled by default. It may cause compatibility problems. 
 
+## VLESS
+
+The support of REALITY is limited. And we will not put many time to catch up with Xray-core's updates. So it is not recommaned to use VLESS or REALITY in this software.
 
 ## Hysteria 1/2
 
@@ -20,6 +23,12 @@ Ports entry example:
 443,444-445,446:447,999
 ```
 
+The speed of brutal should be set in the settings -> protocol settings.
+
+## TUIC
+
+In fact, UDP over Stream is another UDP relay mode and can't be set with UDP relay mode. Also, it requires sing-box server as a "hard fork protocol".
+
 ## Juicity
 
 No "Advanced plugin" supports anymore. Please use common Juicity plugin.
@@ -27,3 +36,24 @@ No "Advanced plugin" supports anymore. Please use common Juicity plugin.
 ## AnyTLS
 
 The original server implementation [only to use self-signed certificate](https://github.com/anytls/anytls-go/blob/4636d90462fa21a510420512d7706a9acf69c7b9/cmd/server/main.go#L63-L68), so if you are using it, you have to enable "Allow insecure", or you can use tools-get cert to pin the cert ( It is noticeable that if you restart your server, the cert will be generated again. ). Reference: [AnyTLS documentation](https://github.com/anytls/anytls-go/blob/main/docs/faq.md#为什么选项这么少--为什么是自签证书)
+
+## HTTP
+
+Support UDP over TCP, but require the server using sing-box.
+
+The original sing-box client does not support UDP over TCP, while the server support it for no reason. So husi support it.
+
+## NaïveProxy
+
+Not support custom certificate. Refer: [Options against spirit of naiveproxy](https://github.com/SagerNet/SagerNet/issues/337).  But considersing some debug situation or others, we still support custom SNI.
+
+Because the sing-box server support UDP over TCP,  we support it, too.
+
+Principle:
+
+```mermaid
+graph TD
+    A[user] -- "UDP packet" --> B[sing-box client];
+    B -- "Socks5<br/>(with UoT magic address sp.v2.udp-over-tcp.arpa)" --> C[naiveproxy client];
+    C -- "forward connection as is<br/>" --> D[sing-box server];
+```
