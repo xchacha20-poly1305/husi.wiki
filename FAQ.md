@@ -89,7 +89,7 @@ See [Culture](./Culture#Icon).
 
 # Can't use it / Profile won't connect! / Other software works but Husi doesn't
 
-Husi is not suitable for you.
+The stars are not aligned for us. Husi is not suitable for you.
 
 # High Latency in URL Test
 
