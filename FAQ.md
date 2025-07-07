@@ -45,3 +45,18 @@ See [Culture](./Culture#Icon).
 # Can't use it / Profile won't connect! / Other software works but Husi doesn't
 
 Husi is not suitable for you.
+
+# High Latency in URL Test
+
+Why is your URL test latency low in other software, but several times higher in husi?
+
+1.  **Deceptive Practices.** Many service providers, in an effort to mislead end-users, employ various strategies to make latency figures look better. These include, but are not limited to: hijacking common HTTP test connections; diverting speed test traffic through dedicated lines at relay points; and using specific test URLs provided with Clash configurations. This often results in latency figures that are unrealistically low but visually appealing in such software.
+
+2.  **Self-Deception.** Some software, to cater to end-users, omits parts of the time taken during the HTTP connection establishment process, causing the URL test to display only the latency of a single Round-Trip Time (1 RTT).
+
+Husi uses HTTPS for test connections by default and calculates the full duration. Therefore, the latency appears slightly higher, but it more accurately reflects the actual experienced latency.
+
+<details>
+  <summary>A Personal Note</summary>
+  If you are fed up with fake latency figures, you can try deploying <a href="https://github.com/xchacha20-poly1305/airport2hell">airport2hell</a>. Please note that the public endpoints it provides are occasionally subject to attacks.
+</details>
