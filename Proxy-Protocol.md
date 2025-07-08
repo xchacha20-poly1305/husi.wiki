@@ -57,3 +57,11 @@ graph TD
     B -- "Socks5<br/>(with UoT magic address sp.v2.udp-over-tcp.arpa)" --> C[naiveproxy client];
     C -- "forward connection as is<br/>" --> D[sing-box server];
 ```
+
+## TLS
+
+### ECH
+
+* If you not set ECH config, software will try to get ECH config from DNS record `HTTPS`.
+* When using with uTLS, just fingerprint `chrome` and `firefox` can work.
+* QUIC proxy provided by sing-box also support it.
