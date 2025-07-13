@@ -20,6 +20,8 @@ What you see is what you get, with some exceptions:
 
 * You can choose one of them: system trusted, Mozilla trusted and both system trusted and user added.
 
+* Trust the CA list provided by Mozilla can allow the old devices to use the latest certificates
+
 * If `/sdcard/Android/data/fr.husi/files/ca.pem` exist, husi will try to read certificate from it and load it into trusted roots.
 
 * Just in effect for husi, not for plugins.
