@@ -71,6 +71,12 @@ However, you can use other methods like Multiplex + padding or the AnyTLS protoc
 
 Limited by ability and devices, the developer doesn't have this need.
 
+# Why there is no profile in my subscription ? / Missing profile in subscription
+
+Please refer [Group](./Group#user-agent).
+
+If your proxy providing service is using V2Board, Xboard or other fork of V2Board, you also can try changing the parameters of subscription URL. See [V2Board | Node](https://v2board.com/use/advanced.html). The other forks may support other parameters.
+
 # SimpleMenu Display Issues
 
 When you encounter display issues with SimpleMenu-related options, it is highly likely that you have modified some system settings, especially developer options. These settings generally do not need to be adjusted, and doing so can cause problems.

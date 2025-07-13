@@ -73,6 +73,15 @@ If you set it, it will replace these escapes to the corresponding value:
 * `$version_code`：Husi version code.
 * `$box_version`：sing-box version name.
 
+The proxy providers usually provide differentiated treatment and make relevant rules to reduce the pressure of CC attack based on user-agent. However, because of lots of reasons (such as outdated technique,  the proxy providers don't want user to use particular client or the rules are using allowlist instead of blacklist), using some particular user-agents may fail to receive some or all of the server configuration. You might try a different user-agent to get a complete server list. Here are some popular software user-agents:
+
+- Exclave: `Exclave/${VERSION_NAME}`
+- v2rayNG: `v2rayNG/${VERSION_NAME}`
+- Mihomo (Clash.Meta) For Android: `ClashMetaForAndroid/${VERSION_NAME}`
+- sing-box for Android: `SFA/${VERSION_NAME} (${VERSION_CODE}; sing-box ${VERSION_NAME})`
+- curl: `curl/${VERSION_NAME}`
+- [Popular browsers](https://www.whatismybrowser.com/guides/the-latest-user-agent/)
+
 ## Auto Update
 
 Literally. Due to Android API limitations, the minimum update interval is 15 minutes.
