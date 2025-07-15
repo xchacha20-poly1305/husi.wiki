@@ -1,6 +1,6 @@
 # As a user, what can I do for Husi?
 
-Although Husi has a strong aversion to end-users, you should know that "end-users" here refers to those who cannot report issues correctly and only demand features.
+Although Husi has a strong aversion to end-users, you should know that "end-users" here refers to those who cannot report issues correctly and only demand features, having made no contribution but performs like a highly paid product manager who holds great power bossing the developer.
 
 ## Reporting Issues
 
@@ -70,6 +70,10 @@ However, you can use other methods like Multiplex + padding or the AnyTLS protoc
 ## Multi-platform support like Android TV / iOS
 
 Limited by ability and devices, the developer doesn't have this need.
+
+## Why there is no update subscription function in configuration fragment
+
+This is a meaningless design of "One function, multiple entrances". Using automatically updating subscription is convenient, too.
 
 # Why there is no profile in my subscription ? / Missing profile in subscription
 
