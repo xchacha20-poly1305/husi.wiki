@@ -22,6 +22,8 @@ Subscription: can only update profiles from subscription.
 
 # Subscription
 
+The subscription URL can include basic authentication information. For example, `https://user:pass@example.com`.
+
 ## Subscription Type
 
 ### Raw
