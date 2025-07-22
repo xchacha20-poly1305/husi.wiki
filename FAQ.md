@@ -6,6 +6,10 @@ Although Husi has a strong aversion to end-users, you should know that "end-user
 
 Reporting issues is one of the best ways to support Husi. If you wish to report an issue, please follow these guidelines.
 
+> [!IMPORTANT]
+> 1. If you do not fill out the issue template, the developer may completely ignore your feedback and close your issue directly.
+> 2. If you repeatedly fail to follow the issue template or use the issue section to harass the developer, you may be banned for an indefinite period.
+
 1.  Read [How To Ask Questions The Smart Way](https://www.catb.org/~esr/faqs/smart-questions.html).
 2.  Search previous issues and this FAQ to see if your problem has already been addressed. You can also try using GitHub Copilot as an assistant.
 3.  Create an issue. Please fill out the issue template carefully and confirm the points noted within it.
