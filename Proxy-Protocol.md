@@ -58,16 +58,18 @@ graph TD
     C -- "forward connection as is<br/>" --> D[sing-box server];
 ```
 
-## TLS
+## Common
 
-### uTLS
+### TLS
+
+#### uTLS
 
 * Each option maps to the newest version of fingerprint.
 * In fact, `random` pick a fingerprint between Chrome, FIrefox, Edge, Safari or IOS.
 * `randomized` generates a unique fingerprint.
 * `random` and `randomized` are picked and generated when core starting. So switching / reloading configuration not update them.
 
-### ECH
+#### ECH
 
 * If you not set ECH config, software will try to get ECH config from DNS record `HTTPS`.
 * When using with uTLS, just fingerprint `chrome` and `firefox` can work.
