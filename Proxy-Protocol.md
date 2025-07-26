@@ -68,6 +68,12 @@ graph TD
     C -- "forward connection as is<br/>" --> D[sing-box server];
 ```
 
+## Shadow QUIC
+
+Yet another QUIC based protocol based on [JLS](https://github.com/JimmyHuang454/JLS), implemented in rust.
+
+Thanks to the rust implementation and some meticulous MTU settings, with Android VPN protection, although through socks forwarding, it still as fast as other QUIC based protocol provided by sing-box directly.
+
 ## Common
 
 ### TLS
