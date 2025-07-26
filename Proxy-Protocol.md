@@ -35,6 +35,12 @@ In fact, UDP over Stream is used as a UDP relay mode and can't be set with UDP r
 
 * The protocol specification declares that [the implementation MUST support BBR](https://github.com/juicity/juicity/blob/412dbe43e091788c5464eb2d6e9c169bdf39f19c/cmd/client/README.md?plain=1#L64). But [the configuration provides congestion control option](https://github.com/juicity/juicity/blob/412dbe43e091788c5464eb2d6e9c169bdf39f19c/config/config.go#L34) and the documentation [said that this field can write `cubic`, `bbr` or `new_reno`](https://github.com/juicity/juicity/blob/412dbe43e091788c5464eb2d6e9c169bdf39f19c/cmd/client/README.md?plain=1#L64). However, dramically in fact, it just implements BBR and [other congestion controls are linked to BBR](https://github.com/daeuniverse/outbound/blob/00c4fbb38759a34c2693030dfc5947794d97dd5b/protocol/tuic/common/congestion.go#L15-L22).
 
+## WireGuard
+
+* `Reserved` field originally is a WireGuard reserved field ( see [protocol specification](https://www.wireguard.com/protocol/) ), consisting of 3 uint8 (byte) and all should be 0. However, due to the fact that Cloudflare WARP use this field as an authentication method in some way and disable the request from some country / area without editing this field, the usage of this filed was found and abused widely.
+
+  Support write this filed as a list ( one line one value or split by comma ) or base64 encode the raw bytes.
+
 ## AnyTLS
 
 The original server implementation [only to use self-signed certificate](https://github.com/anytls/anytls-go/blob/4636d90462fa21a510420512d7706a9acf69c7b9/cmd/server/main.go#L63-L68), so if you are using it, you have to enable "Allow insecure", or you can use tools-get cert to pin the cert ( It is noticeable that if you restart your server, the cert will be generated again. ). Reference: [AnyTLS documentation](https://github.com/anytls/anytls-go/blob/main/docs/faq.md#为什么选项这么少--为什么是自签证书)
