@@ -27,7 +27,7 @@ The speed of brutal should be set in the settings -> protocol settings.
 
 ## TUIC
 
-In fact, UDP over Stream is another UDP relay mode and can't be set with UDP relay mode. Also, it requires sing-box server as a "hard fork protocol".
+In fact, UDP over Stream is used as a UDP relay mode and can't be set with UDP relay mode. Also, it requires sing-box server as a "hard fork protocol".
 
 ## Juicity
 
