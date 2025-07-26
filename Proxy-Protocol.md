@@ -15,15 +15,17 @@ The support of REALITY is limited. And we will not put many time to catch up wit
 
 ## Hysteria 1/2
 
-Support origin or sing-box style port hopping syntax. When sharing, it will use origin style.
+* Support origin or sing-box style port hopping syntax. When sharing, it will use origin style.
 
-Ports entry example:
+  Ports entry example:
 
-```
-443,444-445,446:447,999
-```
+  ```
+  443,444-445,446:447,999
+  ```
 
-The speed of brutal should be set in the settings -> protocol settings.
+* The speed of brutal should be set in the settings -> protocol settings.
+
+* The official Hysteria 1 server default set ALPN as `hysteria`. If you set a different value, you may fail to connect.
 
 ## TUIC
 
