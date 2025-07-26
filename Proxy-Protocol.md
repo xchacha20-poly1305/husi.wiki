@@ -33,7 +33,7 @@ In fact, UDP over Stream is used as a UDP relay mode and can't be set with UDP r
 
 ## Juicity
 
-No "Advanced plugin" supports anymore. Please use common Juicity plugin.
+* The protocol specification declares that [the implementation MUST support BBR](https://github.com/juicity/juicity/blob/412dbe43e091788c5464eb2d6e9c169bdf39f19c/cmd/client/README.md?plain=1#L64). But [the configuration provides congestion control option](https://github.com/juicity/juicity/blob/412dbe43e091788c5464eb2d6e9c169bdf39f19c/config/config.go#L34) and the documentation [said that this field can write `cubic`, `bbr` or `new_reno`](https://github.com/juicity/juicity/blob/412dbe43e091788c5464eb2d6e9c169bdf39f19c/cmd/client/README.md?plain=1#L64). However, dramically in fact, it just implements BBR and [other congestion controls are linked to BBR](https://github.com/daeuniverse/outbound/blob/00c4fbb38759a34c2693030dfc5947794d97dd5b/protocol/tuic/common/congestion.go#L15-L22).
 
 ## AnyTLS
 
