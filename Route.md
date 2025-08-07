@@ -1,4 +1,6 @@
-# Overview
+# Rules
+
+## Overview
 
 * One line corresponds to one rule.
 
@@ -40,3 +42,19 @@ Besides, all correspond to sing-box rule [`ip_cidr`](https://sing-box.sagernet.o
 When value is `private`, enable [`source_ip_is_private`](https://sing-box.sagernet.org/configuration/route/rule/#source_ip_is_private)
 
 Other case plus rule to [`source_ip_cidr`](https://sing-box.sagernet.org/configuration/route/rule/#source_ip_is_private)
+
+# Resources
+
+You can set basic resource provider and add **single** srs rule set in route -> "Manage route resource".
+
+Only pre-defined resource providers could be checked version and decided whether to update or not. Custom provider cann't do it.
+
+## Manage route resource
+
+* You only can add **single** srs rule set.
+
+* After setting URL, program will try to cut the rule set name in it.
+
+* It's name must ends with `.srs`.
+
+* After adding it and downloading, you can use with it's name in rules' `set:` field.
