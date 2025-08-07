@@ -5,13 +5,17 @@
 
 ## VMess
 
+* User ID: UUID. If you write a non-uuid string, it will be generated as UUID v5 by [this](https://datatracker.ietf.org/doc/html/rfc4122#section-4.3) specification.
+
 * [Global padding](https://sing-box.sagernet.org/configuration/outbound/vmess/#global_padding): This option is [force-enabled in V2Ray for all encryption methods except `aes-128-ctr`](https://github.com/v2fly/v2ray-core/blob/45e741bae00e2fda57dc8fb911c0ee16fe2e030b/proxy/vmess/outbound/outbound.go#L207).  For compatibility, Husi also forces this option on.  
 
 * [Authenticated length](https://sing-box.sagernet.org/configuration/outbound/vmess/#authenticated_length): This option was added to V2Ray a long time ago to address some [VMess' flaws](https://github.com/v2fly/v2ray-core/pull/940), but it has never been enabled by default. It may cause compatibility problems. 
 
 ## VLESS
 
-The support of REALITY is limited. And we will not put many time to catch up with Xray-core's updates. So it is not recommaned to use VLESS or REALITY in this software.
+* User ID: UUID. If you write a non-uuid string, it will be generated as UUID v5 by [this](https://datatracker.ietf.org/doc/html/rfc4122#section-4.3) specification.
+
+* The support of REALITY is limited. And we will not put many time to catch up with Xray-core's updates. So it is not recommaned to use VLESS or REALITY in this software.
 
 ## Hysteria 1/2
 
