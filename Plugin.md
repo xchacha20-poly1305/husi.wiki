@@ -31,8 +31,8 @@ The standard Android OS does not have permissions named "Autostart" or similar, 
 
 These ways may solve your problem:
 
-1. Give the plugin "Autostart" promission. Raise the priority of "Power saving" for plugin.
-2. Give husi the promission of reading the App list.
+1. Give husi / the plugin "Autostart" promission. Raise the priority of "Power saving" for husi / plugin.
+2. Give husi the promission of reading the App list. If you want to start service from tile / shortcut, please select "Always allow" instead of "Only when using".
 
 ## Failed with "... exits too fast"
 

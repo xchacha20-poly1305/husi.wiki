@@ -91,7 +91,7 @@ When you encounter display issues with SimpleMenu-related options, it is highly 
 
 Reference: [#242](https://github.com/xchacha20-poly1305/husi/issues/242) [#368](https://github.com/xchacha20-poly1305/husi/issues/368)
 
-# Nightly Build Lag
+# Nightly Build Version Lag
 
 Nightly builds have debugging enabled, which includes many development-related overheads that are irrelevant to daily use.
 
@@ -100,6 +100,10 @@ Reference: [#354](https://github.com/xchacha20-poly1305/husi/issues/354)
 # The icon is ugly, the name is weird/pretentious/unpleasant
 
 See [Culture](./Culture#Icon).
+
+# I have already installed plugins but meet "plugin not found"
+
+See [Plugin](./Plugin#plugin-installed-but-it-shows-plugin-not-found)
 
 # Can't use it / Profile won't connect! / Other software works but Husi doesn't
 
