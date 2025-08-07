@@ -84,6 +84,9 @@ The proxy providers usually provide differentiated treatment and make relevant r
 - curl: `curl/${VERSION_NAME}`
 - [Popular browsers](https://www.whatismybrowser.com/guides/the-latest-user-agent/)
 
+> [!IMPORTANT]
+> When using the user-agment mentioned above, DO NOT USE the escapes that provided by husi! Please write them yourself! We use upcase to be different from the lowercase escapes!
+
 ## Auto Update
 
 Literally. Due to Android API limitations, the minimum update interval is 15 minutes.
