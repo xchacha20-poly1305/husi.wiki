@@ -93,4 +93,5 @@ Thanks to the rust implementation and some meticulous MTU settings, with Android
 
 * If you not set ECH config, software will try to get ECH config from DNS record `HTTPS`.
 * When using with uTLS, just fingerprint `chrome` and `firefox` can work.
+* In fact, so-called `android` fingerprint is `android_11_okhttp`.
 * QUIC proxy provided by sing-box also support it.
