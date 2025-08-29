@@ -1,3 +1,24 @@
+# DNS
+
+* Format: Old sing-box DNS URL. There are three variants:
+
+  `local` Use the Android system interface to query DNS. Before Android 10, this option can't query the DNS type except `A` and `AAAA`.
+
+  `{address}(:port)` Use UDP DNS. Default port is 53.
+
+  `{schema}://{address}(:port)(path)` Use DNS based on `schema`. Optional `schema`:
+    | schema | Default Port | Example                               |
+    | ------ | ------------ | ------------------------------------- |
+    | udp    | 53           | udp://dns.google:53                   |
+    | tcp    | 53           | tcp://223.5.5.5                       |
+    | tls    | 853          | tls://1.0.0.1                         |
+    | https  | 443          | https://8.8.8.8                       |
+    | quic   | 853          | quic://223.6.6.6                      |
+    | http3  | 443          | http3://one.one.one.one:443/dns-query |
+    | h3     | 443          | h3://dns.alidns.com:443               |
+
+  For the schema based on HTTPS (`https`, `http3` and `h3`), if `path` is not set, default to use `/dns-query`. If you want to use root path, please use `/`.
+
 # Rules
 
 ## Overview
