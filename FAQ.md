@@ -9,11 +9,13 @@ Reporting issues is one of the best ways to support Husi. If you wish to report 
 > [!IMPORTANT]
 > 1. If you do not fill out the issue template, the developer may completely ignore your feedback and close your issue directly.
 > 2. If you repeatedly fail to follow the issue template or use the issue section to harass the developer, you may be banned for an indefinite period.
+> 3. Feedbacks without evidence equals to defamation.
 
 1.  Read [How To Ask Questions The Smart Way](https://www.catb.org/~esr/faqs/smart-questions.html).
 2.  Search previous issues and this FAQ to see if your problem has already been addressed. You can also try using GitHub Copilot as an assistant.
-3.  Create an issue. Please fill out the issue template carefully and confirm the points noted within it.
-4.  We encourage you to use LLM tools to check if your description is clear and reasonable. However, do not let the LLM fabricate facts, pretend to have detailed issue content, or deceive the developers.
+3. Ensure that you are using the latest version. Husi respect, understand and not oppose using old versions. However, we never handle any problem that occurs in old versions.
+4.  Create an issue. Please fill out the issue template carefully and confirm the points noted within it.
+5.  We encourage you to use LLM tools to check if your description is clear and reasonable. However, do not let the LLM fabricate facts, pretend to have detailed issue content, or deceive the developers.
 
 ## Making suggestions
 
