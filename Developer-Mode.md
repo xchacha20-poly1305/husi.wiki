@@ -1,8 +1,8 @@
 # Overview
 
-Husi provides a hidden entry to developer mode, allowing access to some features not suitable for the general public, also known as "personal stuff". ~~[NSFW (Not Suitable For Worldwide)]~~
+Husi provides a hidden entry to developer mode, allowing access to some features not suitable for the general public, also known as "personal stuff".
 
-The method to enter / exit can be found in the relevant NaïveProxy source code.
+The method to enter / exit can be found in the relevant About page's source code.
 
 # Features
 
