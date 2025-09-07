@@ -13,6 +13,8 @@
 
 ## VLESS
 
+* Due to lack of specification and breaking change frequently, the VLESS supported by sing-box is not latest. So-called XMUX, VLESS encryption are not supported.
+
 * User ID: UUID. If you write a non-uuid string, it will be generated as UUID v5 by [this](https://datatracker.ietf.org/doc/html/rfc4122#section-4.3) specification.
 
 * The support of REALITY is limited. And we will not put many time to catch up with Xray-core's updates. So it is not recommaned to use VLESS or REALITY in this software.
@@ -38,6 +40,8 @@ In fact, UDP over Stream is used as a UDP relay mode and can't be set with UDP r
 ## Juicity
 
 * The protocol specification declares that [the implementation MUST support BBR](https://github.com/juicity/juicity/blob/412dbe43e091788c5464eb2d6e9c169bdf39f19c/cmd/client/README.md?plain=1#L64). But [the configuration provides congestion control option](https://github.com/juicity/juicity/blob/412dbe43e091788c5464eb2d6e9c169bdf39f19c/config/config.go#L34) and the documentation [said that this field can write `cubic`, `bbr` or `new_reno`](https://github.com/juicity/juicity/blob/412dbe43e091788c5464eb2d6e9c169bdf39f19c/cmd/client/README.md?plain=1#L64). However, dramically in fact, it just implements BBR and [other congestion controls are linked to BBR](https://github.com/daeuniverse/outbound/blob/00c4fbb38759a34c2693030dfc5947794d97dd5b/protocol/tuic/common/congestion.go#L15-L22).
+
+* [Juicity #140](https://github.com/juicity/juicity/issues/140) points out that Juicity has invalid DNS behavior. So when using FakeDNS, the core implemented Juicity will be forced enabled.
 
 ## WireGuard
 
