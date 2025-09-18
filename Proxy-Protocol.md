@@ -86,6 +86,8 @@ Thanks to the rust implementation and some meticulous MTU settings, with Android
 
 ### TLS
 
+* Juicity, Hysteria(1, 2) used so-called "pin cert sha256" is a new standard reinvented by V2Ray in fact, while OpenSSL has already invented a way to calculate cert's hash.
+
 #### uTLS
 
 * Each option maps to the newest version of fingerprint.
