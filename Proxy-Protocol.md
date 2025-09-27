@@ -86,7 +86,15 @@ Thanks to the rust implementation and some meticulous MTU settings, with Android
 
 ### TLS
 
-* Juicity, Hysteria(1, 2) used so-called "pin cert sha256" is a new standard reinvented by V2Ray in fact, while OpenSSL has already invented a way to calculate cert's hash.
+
+### Implementations of Certificate Hash Pinning
+
+| Type                          | Supporters    | Features                                                                                                                                                                                                                                                                                                             |
+| ----------------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pin cert sha256               | \*ay, Juicity | A method for calculating the hash of a certificate chain that was "re-invented" by V2Ray. It concatenates the entire certificate chain together before calculating the sha256's base64 value. It is less flexible and generally used for the long-term use of a single, self-signed certificate without replacement. |
+| Fingerprint                   | Mihomo        | The sha256 hex value is used to match **any certificate in the certificate chain**. It is so flexible that it can be used to pin a Certificate Authority (CA) or a leaf certificate.                                                                                                                                 |
+| pinSHA256                     | Hysteria2     | The lax behavior of fingerprint is [considered unsafe](https://github.com/apernet/hysteria/pull/1449), so Hysteria2 only match sha256 with end-entity certificate.                                                                                                                                                   |
+| Certificate public key sha256 | sing-box      | Verifies only the certificate's **public key** and not other information, allowing the pin to remain valid even after the certificate is renewed.                                                                                                                                                                    |
 
 #### uTLS
 
