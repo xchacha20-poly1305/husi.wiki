@@ -97,3 +97,8 @@ Husi uses HTTPS for test connections by default and calculates the full duration
   <summary>A Personal Note</summary>
   If you are fed up with fake latency figures, you can try deploying <a href="https://github.com/xchacha20-poly1305/airport2hell">airport2hell</a>. Please note that the public endpoints it provides are occasionally subject to attacks.
 </details>
+
+# Why There Are Frequent Breaking Changes
+
+- Direct reason: Upstream dependencies such as sing-box and Compose often introduce breaking changes, and we have no choice but to adapt.
+- Root reason: Continuous transformation is the only way to maintain a lightweight and advanced architecture. If we cling to a decaying codebase, it will inevitably wither away. Breaking changes are the necessary evil of progress.
