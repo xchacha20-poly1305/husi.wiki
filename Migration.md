@@ -1,10 +1,3 @@
-# v0.14
-
-## Settings
-
-This version sets some options that you never change to zero value. Please reset the option if you meet this situation. [#618](https://github.com/xchacha20-poly1305/husi/issues/618)
-
-
 # v0.11
 
 ## Settings / Route
