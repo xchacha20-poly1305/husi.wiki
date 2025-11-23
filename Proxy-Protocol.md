@@ -112,7 +112,7 @@ Below is supported transports:
 
 #### HTTP
 
-* If not enabled TLS, uses HTTP/1.1. If enabled TLS, uses HTTP/2.
+* If not enabled TLS, uses HTTP/1.1 and is similar to *ray's so-called "tcp" transports "http obfuscation". If enabled TLS, uses HTTP/2. This feature may cause incompatible.
 
 #### WebSocket
 
