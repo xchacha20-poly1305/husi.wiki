@@ -86,15 +86,29 @@ Thanks to the rust implementation and some meticulous MTU settings, with Android
 
 ## Common
 
+### Multiplex and TCP-Brutal
+
+* Sing-mux is a **private protocol** invented by sing-box, using magic address `sp.mux.sing-box.arpa:444`. It is a different protocol with *ray's `mux.cool`, so they are incompatible.
+* In normal situation, the preference: `h2mux` > `smux` > `yamux`.
+* Sing-mux packs the data of each stream, with which can implement UDP over TCP or make the protocol that not supports UDP Fullcone due to the design flaw support fullcone.
+* [TCP-Brutal](https://github.com/apernet/tcp-brutal) is a brute-force packet sending congestion control came from Hysteria. Because it's manual-set speed only work independently for each connection, so it requires multiplex to ensure their is only one connection exist. So in sing-box TCP-Brutal is forced couple with sing-mux and cann't be used with other protocols/transports that are able to multiplex.
+
+### UDP Over TCP
+
+* [UDP Over TCP](https://sing-box.sagernet.org/configuration/shared/udp-over-tcp/) is a **private protocol** invented in the area of SagerNet. It bumped to version 2 in the area of sing-box. The magic address of version 2 is `sp.v2udp-over-tcp.arpa`.
+* Because sing-mux packs the requests again so it implement UDP over TCP, so it is meaningless to enable sing-mux and UDP Over TCP at the same time.
+
 ### V2Ray transport
 
-These so-called "transports" are invented by *ray, are not parts of original protocols and have invalid semantics. They lack of standard but are used widely, making long-term language corruption. So in sing-box, only *ray-related protocols support them.
+These so-called "transports" are a set of **private protocols** invented by *ray, are not parts of original protocols and have invalid semantics. They lack of standard but are used widely, making long-term language corruption. So in sing-box, only *ray-related protocols support them.
 
 Unsupported transports:
 - mKCP: Brute-force packet sending, and [its co-called "encryption" can be detected precisely](https://github.com/v2ray/v2ray-core/issues/2530).
 - Meek: As a transport transplanted from Tor, it uses **massive** HTTP request to community. But it is very slow. It is designed to abuse CDN and to use in the extreme environments. ("The speed of this protocol is limited, not for using up the 10G bandwidth, but pray for the invaluable family latter to be sent successfully. ")
 - XHTTP: Called "SplitHTTP" before. The master of abusing CDN. It's various mechanism are all for abusing CDN. It creatively use HTTP/3 to pass the CDN and has advanced design that split upload and download connections.
 - mekya:: Combined with meek's HTTP ideas and mKCP's brute-force packet sending. ("Pray that the light to be reflected into the windy and snow.")
+
+Below is supported transports:
 
 #### HTTP
 
