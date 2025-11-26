@@ -103,7 +103,7 @@ Thanks to the rust implementation and some meticulous MTU settings, with Android
 These so-called "transports" are a set of **private protocols** invented by *ray, are not parts of original protocols and have invalid semantics. They lack of standard but are used widely, making long-term language corruption. So in sing-box, only *ray-related protocols support them.
 
 Unsupported transports:
-- mKCP: Brute-force packet sending, and [its co-called "encryption" can be detected precisely](https://github.com/v2ray/v2ray-core/issues/2530).
+- mKCP: Brute-force packet sending but low-performance, and [its co-called "encryption" can be detected precisely](https://github.com/v2ray/v2ray-core/issues/2530).
 - Meek: As a transport transplanted from Tor, it uses **massive** HTTP request to community. But it is very slow. It is designed to abuse CDN and to use in the extreme environments. ("The speed of this protocol is limited, not for using up the 10G bandwidth, but pray for the invaluable family latter to be sent successfully. ")
 - XHTTP: Called "SplitHTTP" before. The master of abusing CDN. It's various mechanism are all for abusing CDN. It creatively use HTTP/3 to pass the CDN and has advanced design that split upload and download connections.
 - mekya:: Combined with meek's HTTP ideas and mKCP's brute-force packet sending. ("Pray that the light to be reflected into the windy and snow.")
@@ -128,13 +128,13 @@ Below is supported transports:
 
 #### gRPC
 
-* The original propose of this transport is to explore another way to abuse CDN instead of WebSocket.
-* The build of husi didn't include full gRPC, but to use `grpclite`, which is only a gRPC emulator, aiming at abusing CDN.
-* Not support Xray's `multiMode`.
+* The original propose of this transport is to explore another way to abuse CDN instead of WebSocket. Originated from [gun](https://github.com/Qv2ray/gun).
+* The build of husi didn't include full gRPC, but to use `grpclite`, which is only a gRPC emulator, aiming at abusing CDN. This is not real and full gRPC implementation, so it's compatibility may be poor.
+* Not compatible with Xray's `multiMode` `authority` or strange usages like using emoji as service.
 
 #### HTTPUpgrade
 
-* It is a transport that not use WebSocket library but to imitate WebSocket, with better performance WebSocket. The lite-weight implementation is only to abuse CDN.
+* Only "perform" WebSocket Upgrade handshake to cheat the CDN, then the rest requests will be forward directly without HTTP/WebSocket packing, which ensure it's performance is better than WebSocket. It is applied to abuse CDN with higher performance.
 * Not support early data.
 
 ### TLS
