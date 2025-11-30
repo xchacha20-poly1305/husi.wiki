@@ -19,6 +19,20 @@
 
   For the schema based on HTTPS (`https`, `http3` and `h3`), if `path` is not set, default to use `/dns-query`. If you want to use root path, please use `/`.
 
+## Fake DNS
+
+* Chrome has added [local network access permission](https://developer.chrome.com/blog/local-network-access) since version 142. So under the situation of mix use Fake IP and Real IP leads to local network access permission request when visiting some websites. Here are 3 resolutions:
+
+  1. Apply Fake IP for all domains.
+  2. Use the IP ranges that [not considered as local address](https://wicg.github.io/local-network-access/#non-public-ip-address-blocks).
+  3. Allow the permission. This is a terrible choice. Opening the gate of local address against the vision of this permission. So this is not recommended.
+
+  Resolution 1 has been add to DNS settings as an option.
+
+  For resolution 2, we has changed default Fake IP range to `198.51.100/24` and `2001:2::/48`. However, this makes new problem: the range of `198.51.100/24` is too narrow to use. Although the range of IPv6 is big enough, but some software requests IPv4 and IPv6 at the same time or requests IPv4 only may make the Fake IPv4 addresses used up. You can choose other address, such as UK Ministry of Defence `25.0.0.0/8` or U.S. Department of Defense's addresses. This is a well-worked workaround but not is unsuitable to become the hardcode default behavior of a software.
+
+  Don't forget to clean your browser cache after changing Fake IP range.
+
 # Rules
 
 ## Overview
