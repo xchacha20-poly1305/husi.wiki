@@ -59,12 +59,6 @@ Please refer [Group](./Group#user-agent).
 
 If your proxy providing service is using V2Board, Xboard or other fork of V2Board, you also can try changing the parameters of subscription URL. See [V2Board | Node](https://v2board.com/use/advanced.html). The other forks may support other parameters.
 
-# SimpleMenu Display Issues
-
-When you encounter display issues with SimpleMenu-related options, it is highly likely that you have modified some system settings, especially developer options. These settings generally do not need to be adjusted, and doing so can cause problems.
-
-Reference: [#242](https://github.com/xchacha20-poly1305/husi/issues/242) [#368](https://github.com/xchacha20-poly1305/husi/issues/368)
-
 # Nightly Build Version Lag
 
 Nightly builds have debugging enabled, which includes many development-related overheads that are irrelevant to daily use.
