@@ -64,6 +64,12 @@ full-dns:api.github.com
 
 * Others correspond to sing-box rule [domain_keyword](https://sing-box.sagernet.org/configuration/route/rule/#domain_keyword).
 
+### Clarify the rumors of rule set.
+
+- `set` uses pre-downloaded rule sets ( You can customize the source ) and single rule set added in asset. Some **end users** said we download them from Internet each time or lazy and ugly way that build from legacy format dynamically.
+
+- Totally different from Clash format, never paste any Clash rules into it.
+
 ## IP
 
 If value is `private`, [`ip_is_private`](https://sing-box.sagernet.org/configuration/route/rule/#ip_is_private) will be enabled.
