@@ -21,6 +21,8 @@
 
 * The support of REALITY is limited. And we will not put many time to catch up with Xray-core's updates. So it is not recommaned to use VLESS or REALITY in this software.
 
+* Because multiplex packs the traffic based on magic address, so when enabling multiplex the function of `xtls-rprx-vison` totally not work. So in the old version we prevent enable these two settings at the same time. However, there is an evil usage: use sing-box service and enable multiplex and set flow at the same time. In this situation, client can choose to make flow work or use multiplex easily.
+
 ## Hysteria 1/2
 
 * Support origin or sing-box style port hopping syntax. When sharing, it will use origin style.
