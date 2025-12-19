@@ -70,7 +70,6 @@ The original sing-box client does not support UDP over TCP, while the server sup
 Not support custom certificate. Refer: [Options against spirit of naiveproxy](https://github.com/SagerNet/SagerNet/issues/337).  But considersing some debug situation or others, we still support custom SNI.
 
 Sing-box added some options that original implementation does not have:
-- certificate public key sha256 (not be displayed in GUI)
 - QUIC congestion control
 - ECH
 - UDP Over TCP
