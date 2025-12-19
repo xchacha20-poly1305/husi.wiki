@@ -38,7 +38,7 @@ Furthermore, Husi uses importing sing-box configurations instead of Clash config
 
 It's too complex, and I lack the ability to implement it.
 
-However, you can use other methods like Multiplex + padding or the AnyTLS protocol to achieve strong anti-censorship capabilities.
+However, you can use other methods like Multiplex + padding, AnyTLS or NaïveProxy to achieve strong anti-censorship capabilities.
 
 ## Why is there no service to generate Cloudflare WARP configurations?
 
