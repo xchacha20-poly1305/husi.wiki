@@ -2,6 +2,8 @@ Plugins for husi is used to provide binaries, which cannot be included in the ma
 
 Usage: Install the plugin for the protocol you need.
 
+Expect ShadowQUIC and Mieru, all protocols are implemented by core. You are not needed to use plugins unless you meet compatible problems.
+
 # Special situation
 
 Not update Naiveproxy plugin any more, please use the build of [upstream](https://github.com/klzgrad/naiveproxy/releases).
