@@ -22,6 +22,8 @@ What you see is what you get, with some exceptions:
 
 * Trust the CA list provided by Mozilla can allow the old devices to use the latest certificates
 
+* [Due to the suspicions towards CA is increasing in the anti-censorship community](https://github.com/net4people/bbs/issues/526), to prevent MITM attacking from CA , we have removed the CA from China in the Mozilla and Chrome CA list.
+
 * If `/sdcard/Android/data/fr.husi/files/ca.pem` exist, husi will try to read certificate from it and load it into trusted roots.
 
 * Just in effect for husi, not for plugins.
