@@ -70,7 +70,7 @@ Reference: [#354](https://github.com/xchacha20-poly1305/husi/issues/354)
 
 See [Culture](./Culture#Icon).
 
-# I have already installed plugins but meet "plugin not found"
+# After running on background for a while, plugin cann't use / I have already installed plugins but meet "plugin not found"
 
 See [Plugin](./Plugin#plugin-installed-but-it-shows-plugin-not-found)
 

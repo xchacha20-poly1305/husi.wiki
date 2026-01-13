@@ -27,6 +27,8 @@ When initiating a plugin, husi will try to use the one published by husi first. 
 
 ## Plugin installed, but it shows "Plugin not found"
 
+You may encounter this situation after husi running in background for a while.
+
 Some rogue software provides a poor user experience and countless malicious features, including background auto-start, mutual wake-up, and **push advertisements**. As a result, some manufacturers, while restricting these applications, also limit normal functions.
 
 The standard Android OS does not have permissions named "Autostart" or similar, as this is just a normal cross-application call through one of the four major components of Android, and the plugin does not run continuously in the background.
