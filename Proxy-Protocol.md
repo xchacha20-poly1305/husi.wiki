@@ -156,6 +156,7 @@ Below is supported transports:
 
 #### uTLS
 
+* Based on [The Parrot is Dead](https://people.cs.umass.edu/~amir/papers/parrot.pdf) and the lack of maintenance ( ~~Due to president Donald Trump limited the budget~~ ), using uTLS currently may be easier to be blocked than Go original fingerprint.
 * Each option maps to the newest version of fingerprint.
 * In fact, `random` pick a fingerprint between Chrome, FIrefox, Edge, Safari or IOS.
 * `randomized` generates a unique fingerprint.
