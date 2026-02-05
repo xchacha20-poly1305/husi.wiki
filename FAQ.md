@@ -97,3 +97,9 @@ Husi uses HTTPS for test connections by default and calculates the full duration
 
 - Direct reason: Upstream dependencies such as sing-box and Compose often introduce breaking changes, and we have no choice but to adapt.
 - Root reason: Continuous transformation is the only way to maintain a lightweight and advanced architecture. If we cling to a decaying codebase, it will inevitably wither away. Breaking changes are the necessary evil of progress.
+
+# Can we replace the Tun implementation to another one instead of sing-box?
+
+If you ask this question, you may be cheat by some tun2socks' implementation's advertisement of benchmark.
+
+The reason why some tun2socks can get a bright grade in its co-called benchmark is Multi-queue. This technology is only for the **tun2socks** situation -- the only thing software do is assemble L3 packet, then throw it into the socks proxy. However, a proxy platform have a lots of thing to balance. The proxy platform can not open a dozen of process, which is different to share other information like route rules and outbound status. But the most important thing is that Android VPN Service can only return a single FD, which make Multi-queue impossible. So their core advantage cann't work. 
