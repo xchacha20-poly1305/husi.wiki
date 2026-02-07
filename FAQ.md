@@ -12,11 +12,11 @@ Reporting issues is one of the best ways to support Husi. If you wish to report 
 > 3. Feedbacks without evidence equals to defamation.
 
 1.  Read [How To Ask Questions The Smart Way](https://www.catb.org/~esr/faqs/smart-questions.html).
-2.  Search previous issues and this FAQ to see if your problem has already been addressed. You can also try using GitHub Copilot as an assistant.
+2.  Search previous issues and this FAQ to see if your problem has already been addressed.
 3. Ensure that you are using the latest version. Husi respect, understand and not oppose using old versions. However, we never handle any problem that occurs in old versions.
 4.  Create an issue. Please fill out the issue template carefully and confirm the points noted within it.
-5.  We encourage you to use LLM tools to check if your description is clear and reasonable. However, do not let the LLM fabricate facts, pretend to have detailed issue content, or deceive the developers.
-6. If you are abusing something (like using Cloudflare CDN to proxy, edge tunnel ), your issue will be ridiculed and closed.
+5.  Never let the LLM fabricate facts, pretend to have detailed issue content, or deceive the developers.
+6. If you are abusing something (like using Cloudflare CDN to proxy, edge tunnel ), your issue will be closed violently.
 
 ## Making suggestions
 
