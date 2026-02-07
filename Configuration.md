@@ -18,7 +18,11 @@ What you see is what you get, with some exceptions:
 
 # Certificate Authority
 
-* You can choose one of them: system trusted, Mozilla trusted and both system trusted and user added.
+* You can choose one of them:
+  - System trusted
+  - Mozilla trusted
+  - Both system trusted and user added
+  - Chrome trusted
 
 * Trust the CA list provided by Mozilla can allow the old devices to use the latest certificates
 
