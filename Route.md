@@ -52,6 +52,18 @@ domain:cloudflare.com
 full-dns:api.github.com
 ```
 
+## Process (Desktop Only)
+
+* When starts with `user`, corresponds to the sing-box rule [user](https://sing-box.sagernet.org/configuration/route/rule/#user).
+
+* When starts with `user_id`, corresponds to the sing-box rule [user_id](https://sing-box.sagernet.org/configuration/route/rule/#user_id).
+
+* When starts with `name`, corresponds to the sing-box rule [process_name](https://sing-box.sagernet.org/configuration/route/rule/#process_name).
+
+* When starts with `regexp`, corresponds to the sing-box rule [process_path_regexp](https://sing-box.sagernet.org/configuration/route/rule/#process_path_regexp).
+
+* Default or when starts with `path`, corresponds to the sing-box rule [process_path](https://sing-box.sagernet.org/configuration/route/rule/#process_path).
+
 ## Domain
 
 * When starts with `set:`, correspond to sing-box rule [rule-set](https://sing-box.sagernet.org/configuration/route/rule/#rule_set).

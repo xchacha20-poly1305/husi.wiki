@@ -1,6 +1,6 @@
 Plugins for husi is used to provide binaries, which cannot be included in the main application due to their size.
 
-Usage: Install the plugin for the protocol you need.
+Usage: Install the plugin for the protocol you need. ( On Android, it is the apk that release independently. On desktop, it is the protocol's binary executable file. )
 
 Expect ShadowQUIC and Mieru, all protocols are implemented by core. You are not needed to use plugins unless you meet compatible problems.
 
@@ -8,7 +8,7 @@ Expect ShadowQUIC and Mieru, all protocols are implemented by core. You are not 
 
 Not update Naiveproxy plugin any more, please use the build of [upstream](https://github.com/klzgrad/naiveproxy/releases).
 
-# Providers
+# Providers (Android Only)
 
 Internal supported providers:
 
@@ -17,7 +17,7 @@ Internal supported providers:
 * [SagerNet](https://github.com/SagerNet/SagerNet)
 * [MatsuriDayo](https://github.com/MatsuriDayo/plugins)
 
-Besides, you can set custom plugin provider's prefix in setting. Because plugins are using external binaries, please make sure you **TOTALLY trust** the provider.
+Besides, in the developer mode, you can set custom plugin provider's prefix in setting. Because plugins are using external binaries, please make sure you **TOTALLY trust** the provider.
 
 Due to the universal nature of the plugin, you don't have to install the same plugin from different providers.
 
@@ -25,7 +25,7 @@ When initiating a plugin, husi will try to use the one published by husi first. 
 
 # FAQ
 
-## Plugin installed, but it shows "Plugin not found"
+## Plugin installed, but it shows "Plugin not found" (Android Only)
 
 You may encounter this situation after husi running in background for a while.
 
