@@ -18,10 +18,6 @@ Reporting issues is one of the best ways to support Husi. If you wish to report 
 5.  Never let the LLM fabricate facts, pretend to have detailed issue content, or deceive the developers.
 6. If you are abusing something (like using Cloudflare CDN to proxy, edge tunnel ), your issue will be closed violently.
 
-## Making suggestions
-
-In its early days, Husi rejected user suggestions because most people would just glance at the software, find a feature they wanted was missing, and then open an issue to vent their frustration and waste the developers' emotional energy. Embracing the principle that "all rivers run into the sea, greatness comes from inclusion," Husi has now specifically opened [Discussions](https://github.com/xchacha20-poly1305/husi/discussions), where suggestions posted are almost never closed rudely. Of course, if your suggestion is purely AI-generated, it will not be considered.
-
 # Why is feature X missing?
 
 Every program includes novel features and omits someone's favorite feature. Your favorite feature might be missing because it doesn't fit, because it affects design clarity, because it's a bad idea, or even because the developer lacks the ability or doesn't have the need for it.
@@ -64,7 +60,7 @@ If your proxy providing service is using V2Board, Xboard or other fork of V2Boar
 
 Nightly builds have debugging enabled, which includes many development-related overheads that are irrelevant to daily use.
 
-Reference: [#354](https://github.com/xchacha20-poly1305/husi/issues/354)
+Reference: [github#354](https://github.com/xchacha20-poly1305/husi/issues/354)
 
 # The icon is ugly, the name is weird/pretentious/unpleasant
 
