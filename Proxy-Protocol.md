@@ -94,7 +94,6 @@ Thanks to the rust implementation and some meticulous MTU settings, with Android
 ### Multiplex and TCP-Brutal
 
 * Sing-mux is a **private protocol** invented by sing-box, using magic address `sp.mux.sing-box.arpa:444`. It is a different protocol with *ray's `mux.cool`, so they are incompatible.
-* In normal situation, the preference: `h2mux` > `smux` > `yamux`.
 * Sing-mux packs the data of each stream, with which can implement UDP over TCP or make the protocol that not supports UDP Fullcone due to the design flaw support fullcone.
 * [TCP-Brutal](https://github.com/apernet/tcp-brutal) is a brute-force packet sending congestion control came from Hysteria. Because it's manual-set speed only work independently for each connection, so it requires multiplex to ensure their is only one connection exist. So in sing-box TCP-Brutal is forced couple with sing-mux and cann't be used with other protocols/transports that are able to multiplex.
 
