@@ -1,3 +1,7 @@
+# v1.0.8
+
+The data directory migration: from `~/.husi` to `~/.config/husi`. You can move the directory to migrate the data.
+
 # v0.11
 
 ## Settings / Route
