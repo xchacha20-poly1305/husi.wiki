@@ -18,6 +18,34 @@ Reporting issues is one of the best ways to support Husi. If you wish to report 
 5.  Never let the LLM fabricate facts, pretend to have detailed issue content, or deceive the developers.
 6. If you are abusing something (like using Cloudflare CDN to proxy, edge tunnel ), your issue will be closed violently.
 
+# Can not run on desktop
+
+Please install Java runtime >= 21.
+
+**Windows**:
+
+<https://www.oracle.com/java/technologies/downloads/#jdk21-windows>
+
+Or use winget:
+
+```shell
+winget install -e --id Azul.Zulu.21.JRE
+```
+
+**macOS**:
+
+Use Homebrew to install JDK：
+
+```shell
+brew install --cask temurin@21
+```
+
+**Linux**:
+
+Use your favorite package manager to install Java Runtime。
+
+By the way, we will never bundle JRE into the install package to prevent users from reading documentation, which is a extremely lazy and sick behavior.
+
 # Why is feature X missing?
 
 Every program includes novel features and omits someone's favorite feature. Your favorite feature might be missing because it doesn't fit, because it affects design clarity, because it's a bad idea, or even because the developer lacks the ability or doesn't have the need for it.
