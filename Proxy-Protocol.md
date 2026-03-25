@@ -163,7 +163,7 @@ Below is supported transports:
 * Each option maps to the newest version of fingerprint.
 * In fact, `random` pick a fingerprint between Chrome, FIrefox, Edge, Safari or IOS.
 * `randomized` generates a unique fingerprint.
-* `random` and `randomized` are picked and generated when core starting. So switching / reloading configuration not update them.
+* `random` and `randomized` are picked and generated at random when application starting. So switching / reloading configuration not update them.
 
 #### ECH
 
