@@ -89,6 +89,10 @@ Yet another QUIC based protocol based on [JLS](https://github.com/JimmyHuang454/
 
 Thanks to the rust implementation and some meticulous MTU settings, with Android VPN protection, although through socks forwarding, it still as fast as other QUIC based protocol provided by sing-box directly.
 
+## Mieru
+
+* Traffic pattern: Due to this field includes dozens of options and may have breaking changes in the future, you should input raw JSON into it. Reference: <https://github.com/enfein/mieru/blob/main/docs/traffic-pattern.md>
+
 ## Common
 
 ### Multiplex and TCP-Brutal
