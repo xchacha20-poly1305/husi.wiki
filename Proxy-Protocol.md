@@ -33,6 +33,8 @@
   443,444-445,446:447,999
   ```
 
+* Hysteria2 supports random port hopping interval. Syntax: `10s-20s`. Also, you can input a single duration.
+
 * The speed of brutal should be set in the settings -> protocol settings.
 
 * The official Hysteria 1 server default set ALPN as `hysteria`. If you set a different value, you may fail to connect.
