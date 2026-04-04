@@ -91,7 +91,7 @@ Thanks to the rust implementation and some meticulous MTU settings, with Android
 
 ## Mieru
 
-* Traffic pattern: Due to this field includes dozens of options and may have breaking changes in the future, you should input raw JSON into it. Reference: <https://github.com/enfein/mieru/blob/main/docs/traffic-pattern.md>
+* Traffic pattern: Due to this field includes dozens of options and may have breaking changes in the future, you should input raw JSON or the base64 string expoted by `mieru export traffic-pattern` into it. Reference: <https://github.com/enfein/mieru/blob/main/docs/traffic-pattern.md>
 
 ## Common
 
