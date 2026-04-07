@@ -70,10 +70,6 @@ However, you can use other methods like Multiplex + padding, AnyTLS or NaïvePro
 2. It can only generate WireGuard configurations that are not resistant to blocking. There have been several instances in the past where WARP's availability has significantly decreased. WARP is not an effective means of dealing with the GFW.
 3. A large number of end-users equate WireGuard with WARP, which is frustrating. Cutting it off at the source is the best way to deal with this kind of meaningless feedback.
 
-## Multi-platform support like Android TV / iOS
-
-Limited by ability and devices, the developer doesn't have this need.
-
 ## Why there is no update subscription function in configuration fragment
 
 This is a meaningless design of "One function, multiple entrances". Using automatically updating subscription is convenient, too.
