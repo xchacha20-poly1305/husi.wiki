@@ -43,6 +43,11 @@
 
     If use `+dns` tag, it will also build DNS rule; If use `-dns` tag, it will not build DNS rule.
 
+    The DNS matching stage is decided by the field instead of guessing from the rule-set tag prefix:
+
+    * `+dns` / `-dns` in `domains`: matches at DNS request stage.
+    * `+dns` / `-dns` in `ip`: matches at DNS response stage, and is converted automatically to `evaluate + match_response`.
+
 Example：
 
 ```
@@ -68,6 +73,8 @@ full-dns:api.github.com
 
 * When starts with `set:`, correspond to sing-box rule [rule-set](https://sing-box.sagernet.org/configuration/route/rule/#rule_set).
 
+  If written as `set+dns:*`, it means DNS request-stage rule-set matching. A typical example is `set+dns:geosite-cn`.
+
 * When starts with `full:`, correspond to sing-box rule [domain](https://sing-box.sagernet.org/configuration/route/rule/#domain).
 
 * When starts with `domain:`, correspond to sing-box rule [domain_suffix](https://sing-box.sagernet.org/configuration/route/rule/#domain_suffix).
@@ -89,6 +96,10 @@ If value is `private`, [`ip_is_private`](https://sing-box.sagernet.org/configura
 If value is `any` and this is a DNS rule, [`ip_accept_any`](https://sing-box.sagernet.org/zh/configuration/dns/rule/#ip_accept_any) will be enabled.
 
 Besides, all correspond to sing-box rule [`ip_cidr`](https://sing-box.sagernet.org/configuration/route/rule/#ip_cidr).
+
+If written as `set+dns:*`, it means DNS response-stage rule-set matching. A typical example is `set+dns:geoip-cn`.
+
+If your custom rule-set actually matches IPs, put it in the `ip` field instead of relying on tag naming conventions such as `geoip-*`.
 
 ## Source IP
 

@@ -1,3 +1,48 @@
+# v1.2
+
+## Route / DNS
+
+After adapting to sing-box 1.14, legacy DNS address filtering is now migrated explicitly to the response matching model.
+
+`+dns` / `-dns` no longer depends on rule-set tag names such as `geoip-*` or `geosite-*`. The meaning is now decided by the field you put it in:
+
+* `+dns` / `-dns` in `domains`: matches at DNS request stage.
+* `+dns` / `-dns` in `ip`: matches at DNS response stage, and will be converted automatically to the `evaluate + match_response` model required by sing-box 1.14.
+
+This means:
+
+If your DNS IP matching rules were already written in the `ip` field, you usually do not need to change anything. The behavior is now more accurate.
+If you previously relied on the `geoip-*` prefix to make a custom rule-set behave like DNS IP matching, you should now put that rule in the `ip` field instead of relying on tag naming.
+If you put `set+dns:*` in the `domains` field, it now only means domain request matching. It is no longer treated as DNS response IP matching.
+
+Example:
+
+In old behavior, the following rule could be misinterpreted because of tag-name heuristics:
+
+```text
+// domain
+set+dns:custom-set
+```
+
+If `custom-set` is actually an IP rule-set, write it as:
+
+```text
+// IP
+set+dns:custom-set
+```
+
+Built-in rules keep the same intended meaning:
+
+```text
+// domain
+set+dns:geosite-cn
+
+// IP
+set+dns:geoip-cn
+```
+
+Also, when a single rule contains both request-side DNS rule-sets and response-side DNS rule-sets, they are now combined correctly instead of one side overwriting the other.
+
 # v1.0.8
 
 The data directory migration: from `~/.husi` to `~/.config/husi`. You can move the directory to migrate the data.
