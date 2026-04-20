@@ -68,7 +68,7 @@ However, you can use other methods like Multiplex + padding, AnyTLS or NaïvePro
 
 1. It relies on a non-free network service.
 2. It can only generate WireGuard configurations that are not resistant to blocking. There have been several instances in the past where WARP's availability has significantly decreased. WARP is not an effective means of dealing with the GFW.
-3. A large number of end-users equate WireGuard with WARP, which is frustrating. Cutting it off at the source is the best way to deal with this kind of meaningless feedback.
+3. Do not assume that WireGuard is equal to WARP.
 
 ## Why there is no update subscription function in configuration fragment
 
@@ -90,7 +90,7 @@ Reference: [github#354](https://github.com/xchacha20-poly1305/husi/issues/354)
 
 See [Culture](./Culture#Icon).
 
-# After running on background for a while, plugin cann't use / I have already installed plugins but meet "plugin not found"
+# After running on background for a while, plugin can't use / I have already installed plugins but meet "plugin not found"
 
 See [Plugin](./Plugin#plugin-installed-but-it-shows-plugin-not-found)
 
