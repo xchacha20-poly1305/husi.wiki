@@ -17,7 +17,9 @@
     | http3  | 443          | http3://one.one.one.one:443/dns-query |
     | h3     | 443          | h3://dns.alidns.com:443               |
 
-  For the schema based on HTTPS (`https`, `http3` and `h3`), if `path` is not set, default to use `/dns-query`. If you want to use root path, please use `/`.
+    _`h3` is the alias of `http3`. They are absolutely same._
+
+  For the schema based on HTTPS (`https`, `http3` and `h3`), if `path` is not set, default to use `/dns-query`. If you want to use root path, please use `/` to hold the place.
 
 ## Fake DNS
 
