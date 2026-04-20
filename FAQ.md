@@ -16,7 +16,7 @@ Reporting issues is one of the best ways to support Husi. If you wish to report 
 3. Ensure that you are using the latest version. Husi respect, understand and not oppose using old versions. However, we never handle any problem that occurs in old versions.
 4.  Create an issue. Please fill out the issue template carefully and confirm the points noted within it.
 5.  Never let the LLM fabricate facts, pretend to have detailed issue content, or deceive the developers.
-6. If you are abusing something (like using Cloudflare CDN to proxy, edge tunnel ), your issue will be closed violently.
+6. If you are abusing something ( like using Cloudflare CDN to proxy, edge tunnel ), your issue will be closed violently.
 
 # Can not run on desktop
 
@@ -44,7 +44,7 @@ brew install --cask temurin@21
 
 Use your favorite package manager to install Java Runtime。
 
-By the way, we will never bundle JRE into the install package to prevent users from reading documentation, which is a extremely lazy and sick behavior.
+By the way, we will never bundle JRE into the install package to prevent users from reading documentation, which is a extremely lazy behavior and an appeasement.
 
 # Why is feature X missing?
 
