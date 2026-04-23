@@ -20,4 +20,6 @@ Because this protocol uses a fixed port and lacks authentication, it completely 
 
 ## DNS
 
-For TCP DNS, the parameter `reuse=1` can be added to the link to reuse TCP connections. Due to its crude implementation, it may cause memory or goroutine leaks.
+For TCP DNS, the parameter `reuse=1` can be added to the link to reuse TCP connections. 
+
+For TCP and TLS, the parameter `pipeline` can be added to the link to use DNS pipeline introduced in [RFC 8490](https://datatracker.ietf.org/doc/html/rfc8490). (When TCP DNS using pipeline, the reuse will be enabled forced.)
