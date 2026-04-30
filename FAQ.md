@@ -46,6 +46,15 @@ Use your favorite package manager to install Java Runtime。
 
 By the way, we will never bundle JRE into the install package to prevent users from reading documentation, which is a extremely lazy behavior and an appeasement.
 
+# On Windows, Chinese characters in the tray appear as squares
+
+Open `%AppData%\husi` (`C:\Users\<username>\AppData\Roaming\husi`)
+
+Edit the `desktop-java-opts.conf` file and add the following line at the end:
+```
+-Dfile.encoding=GBK
+```
+
 # Why is feature X missing?
 
 Every program includes novel features and omits someone's favorite feature. Your favorite feature might be missing because it doesn't fit, because it affects design clarity, because it's a bad idea, or even because the developer lacks the ability or doesn't have the need for it.
