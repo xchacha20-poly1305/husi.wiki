@@ -1,5 +1,13 @@
 # v1.2
 
+## Desktop startup args files
+
+ When the startup args files are not existed, not copy template to hold the place any more. Instead, husi read the template directly. If you don't set any startup args and want to use default, please delete:
+
+- Linux: `$XDG_CONFIG_HOME/husi`
+- macOS: `~/Library/Application Support/husi`
+- Windows: `%APPDATA%\husi`
+
 ## Route / DNS
 
 After adapting to sing-box 1.14, legacy DNS address filtering is now migrated explicitly to the response matching model.
