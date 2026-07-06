@@ -2,7 +2,7 @@
 
 What you see is what you get, with some exceptions:
 
-* Click on the title to scroll to the first proxy or the selected proxy. Long click the title to scroll to the selected proxy though you are in other groups.
+* Click on the selected group tag to scroll to the first proxy or the selected proxy. Long click the search bar to scroll to the selected proxy though you are in other groups.
 
 * Proxy list can be dragged by holding the progress bar.
 
