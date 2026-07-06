@@ -22,13 +22,19 @@ Subscription: can only update profiles from subscription.
 
 # Subscription
 
-The subscription URL can include basic authentication information. For example, `https://user:pass@example.com`.
+* The subscription URL can include basic authentication information. For example, `https://user:pass@example.com`.
+* You can set age identity to decrypt [age armor](https://github.com/C2SP/C2SP/blob/main/age.md#ascii-armor) format encrypted text. [age](https://age-encryption.org/) is a simple and modern encrypton format.
 
 ## Subscription Type
 
 ### Raw
 
-Notmal format, like base64, sing-box json configuration; any text containing proxy links.
+Notmal format. First try decoding base64. Then parse text like sing-box json configuration or any text containing proxy links.
+
+> [!NOTE]
+> **Not support parsing Clash/Mihomo configurations.**
+
+* If the returned HTTP head includes `Subscription-Userinfo`, the traffic usage and expiration information can be parsed. [Standard](https://github.com/crossutility/Quantumult/blob/master/extra-subscription-feature.md)
 
 ### OOCv1
 
