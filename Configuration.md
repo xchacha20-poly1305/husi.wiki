@@ -16,6 +16,12 @@ What you see is what you get, with some exceptions:
 
     You can also set an [HTTP proxy bypass list](https://developer.android.com/reference/kotlin/android/net/ProxyInfo#buildDirectProxy(kotlin.String,%20kotlin.Int,%20kotlin.collections.MutableList)). This might resolve issues with some Chinese apps (e.g., Zhihu, JD.com, iFlytek) becoming unusable after setting an HTTP proxy.  If left empty, a built-in list will be used. If you don't want to set any values, you can just set a single "#".
 
+# Per-app proxy
+
+* Scan Chinese apps only scans system apps when enabling "Show System Application".
+
+* Applications without the "have full network access" permission (`android.permission.internet`) are not shown. e.g. Gemini (`com.google.android.apps.bar`d) does not have Internet permission and it connects to the Internet through the app named "Google" (`com.google.android.googlequicksearchbox`). You should search for "Google" rather than "Gemini".
+
 # Certificate Authority
 
 * You can choose one of them:
