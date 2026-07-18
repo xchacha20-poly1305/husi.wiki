@@ -95,6 +95,16 @@ Thanks to the rust implementation and some meticulous MTU settings, with Android
 
 * Traffic pattern: Due to this field includes dozens of options and may have breaking changes in the future, you should input raw JSON or the base64 string expoted by `mieru export traffic-pattern` into it. Reference: <https://github.com/enfein/mieru/blob/main/docs/traffic-pattern.md>
 
+## OpenConnect
+
+* The interactive authentication has dialog and system notification. But if you miss them, you can also finish it in dashboard. Some information will be cached after authentication successed, you can clean them manually.
+
+* Some paramaters does not be exposed as GUI preference. You can use custom configuration to configure them. Or if you think some of them is important to be exposed in GUI, welcome to submit feature request.
+
+## OpenVPN
+
+* Some paramaters does not be exposed as GUI preference. You can use custom configuration to configure them. Or if you think some of them is important to be exposed in GUI, welcome to submit feature request.
+
 ## Common
 
 ### Multiplex and TCP-Brutal
