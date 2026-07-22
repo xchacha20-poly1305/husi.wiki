@@ -57,6 +57,16 @@ A rarely used shadowsocks subscription format.
 
 Force resolve server address to IP address. If can, it will also sets HTTP host and SNI.
 
+## Filter (Regex)
+
+Exclude filter: matched nodes will be deleted. Match by node name. Leave it blank to disable filtering.
+
+Example · Filter out useless notification messages:
+
+```regex
+(?i)remain|(?i)expir|(?i)website|(?i)announc
+```
+
 ## Deduplication
 
 Remove duplicate profiles.

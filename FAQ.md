@@ -67,6 +67,16 @@ Previously, due to chaotic, missing, or insufficient sharing standards for proxy
 
 Furthermore, Husi uses importing sing-box configurations instead of Clash configurations because we use sing-box internally. Also, the configuration fields in sing-box have consistent meanings, which helps avoid other compatibility issues.
 
+## Why not parse more information from subscription's HTTP headers?
+
+Beside `Subscription-Userinfo`, the airport subscription also includes but not limited to these headers:
+
+- `Content-Disposition`
+- `Profile-Update-Interval`
+- `Profile-Web-Page-URL`
+
+The purpose of these headers are clearly cross the line, more like "Controlling airport teaching user to do" and "expand advertisement feelers". As we provides manually options, how to configurate should respect user's free will.
+
 ## Why is XHTTP not supported?
 
 It's too complex, and I lack the ability to implement it.
