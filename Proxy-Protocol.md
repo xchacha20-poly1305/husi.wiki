@@ -173,13 +173,13 @@ Below is supported transports:
 
 * Based on [The Parrot is Dead](https://people.cs.umass.edu/~amir/papers/parrot.pdf) and the lack of maintenance ( ~~Due to president Donald Trump limited the budget~~ ), using uTLS currently may be easier to be blocked than Go original fingerprint.
 * Each option maps to the newest version of fingerprint.
-* In fact, `random` pick a fingerprint between Chrome, FIrefox, Edge, Safari or IOS.
+* So-called `android` fingerprint is `android_11_okhttp`.
+* In fact, `random` pick a fingerprint between Chrome, Firefox, Edge, Safari or IOS.
 * `randomized` generates a unique fingerprint.
 * `random` and `randomized` are picked and generated at random when application starting. So switching / reloading configuration not update them.
 
 #### ECH
 
 * If you not set ECH config, software will try to get ECH config from DNS record `HTTPS`.
-* When using with uTLS, just fingerprint `chrome` and `firefox` can work.
-* In fact, so-called `android` fingerprint is `android_11_okhttp`.
+* When using with uTLS, only a little part of fingerprint works.
 * QUIC proxy provided by sing-box also support it.
