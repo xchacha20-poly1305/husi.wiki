@@ -33,9 +33,6 @@ Provides `.dmg` package.
 | `.rpm`        | rpm                  |
 | `.pkg.tar.gz` | pacman               |
 
-> [!NOTE]
-> Limited by personal hardware, we release no rpm package for arm64.
-
 > [!TIP]
 > If you need package for other distribution, welcome publish feature request or open merge request!
 
