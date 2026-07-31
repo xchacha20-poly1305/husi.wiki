@@ -45,3 +45,9 @@ Learn <https://sing-box.sagernet.org/configuration/shared/dial/#network_strategy
 Network Preferred Interface always set for [network_type](https://sing-box.sagernet.org/configuration/shared/dial/#network_type).
 
 It is worth noting that this settings may not work on some devices.(Error: `operation not permitted` )
+
+# Hide launcher icon
+
+* Only available on Android.
+
+* The way to recover: Open dialer keyboard and input `*#*#231230#*#*`.
