@@ -51,7 +51,7 @@ In fact, UDP over Stream is used as a UDP relay mode and can't be set with UDP r
 
 ## WireGuard
 
-* `Reserved` field originally is a WireGuard reserved field ( see [protocol specification](https://www.wireguard.com/protocol/) ), consisting of 3 uint8 (byte) and all should be 0. However, due to the fact that Cloudflare WARP use this field as an authentication method in some way and disable the request from some country / area without editing this field, the usage of this filed was found and abused widely.
+* `Reserved` field originally is a WireGuard reserved field ( see [protocol specification](https://www.wireguard.com/protocol/) ), consisting of 3 uint8 (byte) and all should be 0. However, due to the fact that Cloudflare WARP use this field as an authentication method in some way, the usage of this filed was found and abused widely.
 
   Support write this filed as a list ( one line one value or split by comma ) or base64 encode the raw bytes.
 
