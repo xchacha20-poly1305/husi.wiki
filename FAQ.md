@@ -81,8 +81,6 @@ The purpose of these headers are clearly cross the line, more like "Controlling 
 
 It's too complex, and I lack the ability to implement it.
 
-However, you can use other methods like Multiplex + padding, AnyTLS or NaïveProxy to achieve strong anti-censorship capabilities.
-
 ## Why is there no service to generate Cloudflare WARP configurations?
 
 1. It relies on a non-free network service.

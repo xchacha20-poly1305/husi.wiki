@@ -61,6 +61,8 @@ In fact, UDP over Stream is used as a UDP relay mode and can't be set with UDP r
 
 * Some network hit showcase the usage that combines AnyTLS and REALITY. Yes, sing-box can do this. But this may be the accident production of implementing the protocol with sing-box. The developers of mihomo declare that unless the author of AnyTLS creates Pull Request themselves, the will not allow this usage. Husi also decide not not do it.
 
+* This protocol is widely used in paid proxy providers and most of them tend to skip cert verification for it. And the protocol's client metadata can be used for discrimination. 
+
 ## HTTP
 
 Support UDP over TCP, but require the server using sing-box.
