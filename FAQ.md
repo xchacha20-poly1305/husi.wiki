@@ -32,6 +32,8 @@ Or use winget:
 winget install -e --id Azul.Zulu.21.JRE
 ```
 
+_If you don't understand what's the meaning of this. Please choose the package that includes "jbr" in name._
+
 **macOS**:
 
 Use Homebrew to install JDK：
@@ -43,8 +45,6 @@ brew install --cask temurin@21
 **Linux**:
 
 Use your favorite package manager to install Java Runtime。
-
-By the way, we will never bundle JRE into the install package to prevent users from reading documentation, which is a extremely lazy behavior and an appeasement.
 
 # On Windows, Chinese characters in the tray appear as squares
 

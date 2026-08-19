@@ -1,6 +1,6 @@
 ## Release Channels
 
-Husi adopts a multi-channel release strategy: Stable, Beta, and Nightly Build.
+Husi adopts a multi-channel release strategy: Stable and Beta.
 
 ### Stable Version
 
@@ -16,7 +16,7 @@ Husi provides different flavor distribution.
 
 ### Windows
 
-Provides executable installer and portable package packet by zip.
+Provides executable installer and portable package packet by zip. The filename includes `jbr` one is including striped Java runtime, allowing you not installing Java first.
 
 ### macOS
 
@@ -32,9 +32,12 @@ Provides `.dmg` package.
 | `.deb`        | apt                  |
 | `.rpm`        | rpm                  |
 | `.pkg.tar.gz` | pacman               |
+| `.AppImage`   | Almost Any\*         |
 
 > [!TIP]
 > If you need package for other distribution, welcome publish feature request or open merge request!
+
+\*: Still needs glibc. And AppImage version includes JBR, which enables you running without Java runtime.
 
 ### Android
 
