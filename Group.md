@@ -96,7 +96,7 @@ The proxy providers usually provide differentiated treatment and make relevant r
 - Exclave: `Exclave/${VERSION_NAME}`
 - v2rayNG: `v2rayNG/${VERSION_NAME}`
 - Mihomo (Clash.Meta) For Android: `ClashMetaForAndroid/${VERSION_NAME}`
-- sing-box for Android: `SFA/${VERSION_NAME} (${VERSION_CODE}; sing-box ${VERSION_NAME})`
+- sing-box for Android: `SFA (sing-box ${VERSION_NAME}; LANGUAGE ${LANGUAGE})`
 - curl: `curl/${VERSION_NAME}`
 - [Popular browsers](https://www.whatismybrowser.com/guides/the-latest-user-agent/)
 
