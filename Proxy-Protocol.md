@@ -25,6 +25,8 @@
 
 ## Hysteria 1/2
 
+* Plugin since [v2.8.2](https://github.com/HyNetworks/hysteria/releases/tag/app%2Fv2.8.2) has omitted datagram in QUIC's handshake. This change disallowed new version to connect to legacy server (neither sing-box or official). Using core-implemented Hysteria2 or upgrade server to resolve this problem.
+
 * Support origin or sing-box style port hopping syntax. When sharing, it will use origin style.
 
   Ports entry example:
