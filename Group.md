@@ -77,18 +77,17 @@ The timer will check if the device is connected to any proxy, otherwise the upda
 
 When you update manually, a confirmation dialog will also be displayed.
 
-## User Agent
+## User-Agent
 
 The User-Agent HTTP request header is a characteristic string that lets servers and network peers identify the application, operating system, vendor, and/or version of the requesting user agent.
 
 Learn more: [User-Agent | MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent)
 
-If you don't set it, it will use default value: `husi/${husi_version} (${husi_version_code}; sing-box ${sing-box_version})`
+If you don't set it, it will use default value: `husi/${husi_version} (sing-box ${sing-box_version})`
 
 If you set it, it will replace these escapes to the corresponding value:
 
 * `$version`：Husi version name.
-* `$version_code`：Husi version code.
 * `$box_version`：sing-box version name.
 
 The proxy providers usually provide differentiated treatment and make relevant rules to reduce the pressure of CC attack based on user-agent. However, because of lots of reasons (such as outdated technique,  the proxy providers don't want user to use particular client or the rules are using allowlist instead of blacklist), using some particular user-agents may fail to receive some or all of the server configuration. You might try a different user-agent to get a complete server list. Here are some popular software user-agents:
