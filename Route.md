@@ -111,7 +111,7 @@ Other case plus rule to [`source_ip_cidr`](https://sing-box.sagernet.org/configu
 
 # Resources
 
-You can set basic resource provider and add **single** srs rule set in route -> "Manage route resource".
+You can set basic resource provider and add **single** srs rule set in route -> "Manage route resource". (**Recommended**, most flexible)
 
 Only pre-defined resource providers could be checked version and decided whether to update or not. Custom provider cann't do it.
 
@@ -124,3 +124,14 @@ Only pre-defined resource providers could be checked version and decided whether
 * It's name must ends with `.srs`.
 
 * After adding it and downloading, you can use with it's name in rules' `set:` field.
+
+### Practical examples
+
+1. Use the original route resources, but want to add Telegram split rules:
+
+Add a rule set, URL: `https://raw.githubusercontent.com/Loyalsoldier/geoip/release/srs/telegram.srs`. The name will be auto-filled as `telegram.srs`, then rename it to `geoip-telegram.srs`. After that you can create an IP rule reference in routing rules: `set-dns:geoip-telegram`.
+
+2. Various IDC websites have weird mutual blocking among peers. Unify them to one working outbound:
+
+Add a rule set, URL: `https://raw.githubusercontent.com/nekolsd/sing-geosite/refs/heads/rule-set/category-end-idc.srs`. The name will be auto-filled as `category-end-idc.srs`, then rename it manually to `geosite-end-idc.srs`. After that you can create a domain rule reference in routing rules: `set+dns:geosite-end-idc`.
+
