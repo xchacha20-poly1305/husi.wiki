@@ -35,6 +35,8 @@
 
   Don't forget to clean your browser cache after changing Fake IP range.
 
+* It's said that Fake DNS is a "intrusive" technique. But for a proxy-set-based situation, switching outbound is a frequent behavior, while the downstream application may not refresh DNS cache in time. This is also an important reason that proxy-groups-based proxy like Clash and Surge apply Fake DNS.
+
 # Rules
 
 ## Overview
