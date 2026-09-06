@@ -14,10 +14,8 @@ Additionally, in developer mode, it also collects block information, which may i
 
 ## Anchor
 
+_Android only_
+
 [Anchor](https://github.com/xchacha20-poly1305/anchor) is a LAN shared proxy protocol based on [SagerConnect](https://github.com/SagerNet/SagerConnect). It can be enabled after setting a Wi-Fi SSID filter regular expression in the settings.
 
 Because this protocol uses a fixed port and lacks authentication, it completely trades security for convenience, posing a significant risk of being scanned by malicious devices on public Wi-Fi or LANs, so it is not available to regular users.
-
-## AnyTLS Version
-
-Some "airport" blocks sing-box via AnyTLS's version field. So we provide this option to bypass.
