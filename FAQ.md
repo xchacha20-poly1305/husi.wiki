@@ -91,6 +91,10 @@ It's too complex, and I lack the ability to implement it.
 
 This is a meaningless design of "One function, multiple entrances". Using automatically updating subscription is convenient, too.
 
+## Why not display proxies in double column?
+
+The configuration screen is designed for edit, manage and choosing **main** outbound. Functions like edit, share, server address require space, which is limited under double column. The purpose of double column is for scan and pick outbound quickly, which can be better placed by proxy set display in dashboard.
+
 # Why there is no profile in my subscription ? / Missing profile in subscription
 
 Please refer [Group](./Group#user-agent).
