@@ -77,10 +77,6 @@ Beside `Subscription-Userinfo`, the airport subscription also includes but not l
 
 The purpose of these headers are clearly cross the line, more like "Controlling airport teaching user to do" and "expand advertisement feelers". As we provides manually options, how to configurate should respect user's free will.
 
-## Why is XHTTP not supported?
-
-It's too complex, and I lack the ability to implement it.
-
 ## Why is there no service to generate Cloudflare WARP configurations?
 
 1. It relies on a non-free network service.
