@@ -67,9 +67,11 @@ In fact, UDP over Stream is used as a UDP relay mode and can't be set with UDP r
 
 ## HTTP
 
-Support UDP over TCP, but require the server using sing-box.
+UDP is implemented based on [RFC 9298 Proxying UDP in HTTP](https://datatracker.ietf.org/doc/html/rfc9298)'s `CONNECT-UDP`.
 
-The original sing-box client does not support UDP over TCP, while the server support it for no reason. So husi support it.
+## MASQUE
+
+This MASQUE implementation is defined in [RFC 9484 Proxying IP in HTTP](https://datatracker.ietf.org/doc/html/rfc9484) and not compatible with Cloudflare WARP's so-called "MASQUE", which is a **private protocol** based on the design of standard MASQUE.
 
 ## NaïveProxy
 
