@@ -111,6 +111,20 @@ Thanks to the rust implementation and some meticulous MTU settings, with Android
 
 * Some paramaters does not be exposed as GUI preference. You can use custom configuration to configure them. Or if you think some of them is important to be exposed in GUI, welcome to submit feature request.
 
+## Custom plugin
+
+Custom plugin allows you run **any** executable file as plugin. It's design is inspired by [nekoray's custom core](https://matsuridayo.github.io/n-extra_core/).
+
+The detailed usage refer to [document -- custom plugin](https://github.com/xchacha20-poly1305/husi/blob/dev/docs/custom-plugin.mod).
+
+> [!CAUTION]
+> Security alert ([GHSA-q6pm-rh93-9hr5](https://github.com/xchacha20-poly1305/husi/security/advisories/GHSA-q6pm-rh93-9hr5)):
+> This mechanism runs **any** executable file, so the attacker can take use of it by sharing custom plugin with malicious script. Consider from the security angle, we have disabled sharing custom plugin via internal link (`husi://`) and export/import custom plugin from backup.
+>
+> If somebody share you a guidance to use their custom plugin, take care of it. If you are unsure, ask LLM for help.
+>
+> Extra alert: When running Hysteria 2 as server, it supports [verification via command](https://hysteria.network/docs/advanced/Full-Server-Config/#command-authentication), this feature may be used to attack. Other cores that writer does not known may have the similar mechanism, so you must review them carefully.
+
 ## Common
 
 ### Multiplex and TCP-Brutal
