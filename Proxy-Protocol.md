@@ -91,11 +91,24 @@ graph TD
     C -- "forward connection as is<br/>" --> D[sing-box server];
 ```
 
-## Shadow QUIC
+## ShadowQUIC
 
 Yet another QUIC based protocol based on [JLS](https://github.com/JimmyHuang454/JLS), implemented in rust.
 
 Thanks to the rust implementation and some meticulous MTU settings, with Android VPN protection, although through socks forwarding, it still as fast as other QUIC based protocol provided by sing-box directly.
+
+### SunnyQUIC
+
+* Extra path format example:
+
+  ```
+  backport.example.com:8443
+  [::1]:443
+  wlan0 -> 1.1.1.1:443
+  0.0.0.0:0 -> example.com:443
+  ```
+
+  One line one item. For each line: If it not includes "->", it is remote address; if it includes "->", the content before "->" is the bind target. which can be an IP or a network interface name, and the content after "->" is the remote address.
 
 ## Mieru
 
