@@ -32,7 +32,7 @@ Subscription: can only update profiles from subscription.
 Notmal format. First try decoding base64. Then parse text like sing-box json configuration or any text containing proxy links.
 
 > [!NOTE]
-> **Not support parsing Clash/Mihomo configurations.**
+> **Not support parsing Clash/Mihomo configurations.** This is not bug, don't report it.
 
 * If the returned HTTP head includes `Subscription-Userinfo`, the traffic usage and expiration information can be parsed. [Standard](https://github.com/crossutility/Quantumult/blob/master/extra-subscription-feature.md)
 
