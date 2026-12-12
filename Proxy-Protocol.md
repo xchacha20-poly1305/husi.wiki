@@ -71,7 +71,23 @@ UDP is implemented based on [RFC 9298 Proxying UDP in HTTP](https://datatracker.
 
 ## MASQUE
 
-This MASQUE implementation is defined in [RFC 9484 Proxying IP in HTTP](https://datatracker.ietf.org/doc/html/rfc9484) and not compatible with Cloudflare WARP's so-called "MASQUE", which is a **private protocol** based on the design of standard MASQUE.
+* The "WARP mode" uses Cloudflare WARP's so-called "MASQUE", which is a **private protocol** based on the design of standard MASQUE. If enabled, these config will be applied:
+
+  ```json
+  {
+    "protocol": "cf-connect-ip",
+    "path": "/",
+    "http2_connect_mode": "plain",
+    "capsule_include_context_id": false,
+    "headers": {
+      "Host": "cloudflareaccess.com",
+      "cf-connect-proto": "cf-connect-ip",
+      "pq-enabled": "false"
+    }
+  }
+  ```
+
+  If you set your own path or same name headers, your will override the defaults.
 
 ## NaïveProxy
 
