@@ -89,6 +89,49 @@ UDP is implemented based on [RFC 9298 Proxying UDP in HTTP](https://datatracker.
 
   If you set your own path or same name headers, your will override the defaults.
 
+### Migrating from usque
+
+If you already registered with [usque](https://github.com/Diniboy1123/usque), you can map its `config.json` fields and CLI flags 1-to-1 to Husi's MASQUE settings:
+
+| usque config / flag | Husi MASQUE setting | Notes |
+| --- | --- | --- |
+| - | **WARP Mode** | Must be enabled; defaults SNI to `consumer-masque.cloudflareclient.com` when SNI is blank |
+| `endpoint_v4` / `endpoint_v6` | **Server Address** | Used with HTTP/3 (default); use `endpoint_v6` if `-6` / `--ipv6` was used |
+| `endpoint_h2_v4` / `endpoint_h2_v6` | **Server Address** | Used with HTTP/2 (`--http2`); if `endpoint_h2_v4` is empty, usque defaults to `162.159.198.2` |
+| `-P` / `--connect-port` | **Server Port** | Default `443` |
+| `--http2` | **HTTP Version** | Default `3` (HTTP/3); set to `2` (HTTP/2) if `--http2` was used |
+| `ipv4`, `ipv6` | **Local Address** | Append CIDR prefixes (e.g. `172.16.0.2/32` and `2606:4700:110::2/128`), one per line; omit the corresponding address if `-F` or `-S` was used |
+| `-m` / `--mtu` | **MTU** | Default `1280` |
+| *(enable)* | **TLS** | Must be enabled (required by WARP mode) |
+| `-s` / `--sni-address` | **SNI** | Defaults to `consumer-masque.cloudflareclient.com` in WARP mode when left blank; fill in if using a custom SNI (e.g. `zt-masque.cloudflareclient.com`) |
+| `--insecure` | **Allow Insecure** | Enable only if `--insecure` was used in usque to skip endpoint public key pinning |
+| `endpoint_pub_key` | **Certificate Public Key Sha256** | Convert the PEM public key to Base64-encoded SHA-256 of its PKIX DER bytes (see below) |
+| `private_key` | **Client Key**, **Client Certificate** | Convert to a PEM private key and generate a self-signed PEM certificate (see below) |
+| `id`, `access_token` | *Not needed* | Only used by usque for Cloudflare API registration/account management |
+
+* **Converting `private_key` to Client Key and Client Certificate**
+
+  `usque` stores `private_key` as a Base64-encoded ASN.1 DER ECDSA private key and generates a temporary self-signed certificate at runtime. Husi (sing-box) requires both **Client Key** and **Client Certificate** in PEM format (only the public key is checked by Cloudflare WARP, so the certificate subject and validity period do not matter):
+
+  ```bash
+  # Convert private_key from config.json to PEM (paste into "Client Key")
+  printf '%s' '<private_key>' | base64 -d | openssl ec -inform DER -outform PEM -out client.key
+
+  # Generate a self-signed PEM certificate from it (paste into "Client Certificate")
+  openssl req -new -x509 -key client.key -out client.crt -days 3650 -subj "/CN=WARP"
+  ```
+
+* **Converting `endpoint_pub_key` to Certificate Public Key Sha256**
+
+  `usque` pins the endpoint using `endpoint_pub_key` (a PEM-encoded PKIX public key), which maps to **Certificate Public Key Sha256** (Base64-encoded) in Husi's TLS settings:
+
+  ```bash
+  # Save endpoint_pub_key from config.json as pub.pem, then compute its SHA-256 Base64
+  openssl pkey -pubin -in pub.pem -outform DER | openssl dgst -sha256 -binary | base64
+  ```
+
+  Paste the output into **Certificate Public Key Sha256** (alternatively, you can enable **Allow Insecure** to skip pinning, though pinning is recommended).
+
 ## NaïveProxy
 
 Not support custom certificate. Refer: [Options against spirit of naiveproxy](https://github.com/SagerNet/SagerNet/issues/337).  But considersing some debug situation or others, we still support custom SNI.
